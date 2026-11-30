@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-29T13:56:39+00:00",
+  "generated_at": "2026-11-30T16:32:16+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 50.6955,
-      "rate_date": "2026-11-27",
+      "rate": 50.8109,
+      "rate_date": "2026-11-30",
       "reference_rate": 49.8644,
       "reference_date": "2026-10-30",
-      "change_pct": 1.67,
+      "change_pct": 1.9,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -33,39 +33,97 @@
         "PA6",
         "PP"
       ],
-      "value": "30%",
+      "value": "50%",
+      "severity": "medium",
+      "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - FreightWaves",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjdmako4QzByallQUWF2QnVoQzdNTHhzUndVa1d2MXdRbWU3OTQwaXVvSEFvaVlheTJQazduOWFRbHFrZmpfanZNX2RVR20zSDhERFpkVU1qekxxbEl1aWZqZTNyS0psWlZVd3lCWVZtX2xmVGkxM2wzZzRITnRjSzY4VDNkV2hWWVBacm5LSFl3Z0p0Y2hOLTFuN1JHcDVWRXppYTlBRGtCY2tsQjd1ZXNieVg?oc=5",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Red Sea shipping disruption",
+      "materials": [
+        "PA6",
+        "PP"
+      ],
+      "value": null,
       "severity": "low",
-      "headline": "Red Sea return could see container freight rates slump by 30% next year, warns analyst - TradeWinds News",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX0pkaWRtdjRKeWpma185bUtPS1U5WDBKaUdMeXcxZkhYT041ZUdxRktiSHhDU0E3a3dkNjdWLXYyZUdaZ2tGU2d4NGJUNkVaNEMzLTN4anB0eHBWNzFUSkFOZ29icXI5aTBqR0dXVi1RNUx4em5SYmFONTdYZks2ekVEcTJiTmpvdl9zV3VETlpySVhpVllOZ0RxWE1RUXJFRHF3aVMwMnNuZVJORlRIU3c1SFB0Z18yb1JSWGhrTWhYNFFpOHdmR2RxUjAwbGRRZDVaeA?oc=5",
+      "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Red Sea shipping disruption",
+      "materials": [
+        "PA6",
+        "PP"
+      ],
+      "value": "30%",
+      "severity": "medium",
+      "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
+      "published": "Thu, 05 Nov 2026 12:25:01 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Red Sea shipping disruption",
+      "materials": [
+        "PA6",
+        "PP"
+      ],
+      "value": "453.5%",
+      "severity": "high",
+      "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
+      "published": "Wed, 25 Nov 2026 04:00:13 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Red Sea shipping disruption",
+      "materials": [
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "low",
+      "headline": "Ocean Traffic Returns to Near-Normal through Red Sea - SupplyChainBrain",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZC1zdUtVbENCQ3Q4bXVVeGI0UE16V0x0LXRsbzFMT1VmSzYwUlctTEpkeUVKMUlwc0RrZWlMXzRFU2lycHdERGU1RHVuU2Jsd3Y3aUxWVGJkUmh2MEY0dUMwOE5jaE1lT1FhVmhiVC1pTXBic2pHcVhaMEJ4dWIwenVnVldIcXp5SXNKUUM2TU5wdHpKV3RZVXhLa2d2S3FuSko2eUVZY1NqbzVSSjhvSE9SZ1U4QnNuS3VkVjkxaE5iZWJoRnltTmFobWI?oc=5",
       "published": "Tue, 10 Nov 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
     {
-      "risk_factor": "Red Sea shipping disruption",
+      "risk_factor": "Turkey minimum wage increase",
       "materials": [
+        "PP",
         "PA6",
-        "PP"
+        "Steel"
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Port congestion and Red Sea risks keep container shipping under pressure - Kuehne+Nagel",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnFnVEpJd09lNUtPeEI0a0N1aGpZdTQwWlNLcm5EVm14TnVJMGJPb2xkYUN6WTRwYVgySmtQOWhtX1ZjR0VTRXVOWUV0Nkx4Q1ZySTVLUTlJR2RVRzczWUVjb1BrNFpacU1nNkp3UGV5N2dxYWpCX2RPVS1NdGZhMnRKYmNtRjNO?oc=5",
-      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 | Daily Sabah - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1NNbm9XeVAya1RVYkZfZGk4aS13bHlnZmRMUUczM1NoRGNnUnJaNk0ybk9lNWQ5bnVxLVViNjZvUDdjWUVtZnVQWXA3UWpfYTFlbnlsUmFlMmpyLUl0Q2VZOHpDaDY4SW1yeUZBZnVhVHgxS0JXNl92TUtDRHM0QWwyWWttMzVnLWZKQ21SZVR3ZnpGbDdmb2dzbU1qM0M4VHp3R3VxTkdid9IBqgFBVV95cUxOX1NNbm9XeVAya1RVYkZfZGk4aS13bHlnZmRMUUczM1NoRGNnUnJaNk0ybk9lNWQ5bnVxLVViNjZvUDdjWUVtZnVQWXA3UWpfYTFlbnlsUmFlMmpyLUl0Q2VZOHpDaDY4SW1yeUZBZnVhVHgxS0JXNl92TUtDRHM0QWwyWWttMzVnLWZKQ21SZVR3ZnpGbDdmb2dzbU1qM0M4VHp3R3VxTkdidw?oc=5",
+      "published": "Mon, 30 Nov 2026 13:34:08 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
     {
-      "risk_factor": "Red Sea shipping disruption",
+      "risk_factor": "Turkey minimum wage increase",
       "materials": [
+        "PP",
         "PA6",
-        "PP"
+        "Steel"
       ],
-      "value": null,
-      "severity": "medium",
-      "headline": "T3ex: Red Sea Crisis Unresolved, Container Freight Rates to Stay Elevated Through at Least September; Air Freight Q3 Even Stronger - finance.biggo.com",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kQjB4ckFaQjdsQnZ2bERRbGZZeFJQTHl4YlpKQVpabWJFSWxVUUlRakVlZGl5QnpJME1yd2lqdEdTaDgtYkRYRzFXSGZIU0g3UENwS1RTbmtZNm41TEtsNldiSWdRbzJFT1JlSzctWjF3Sks5aFE?oc=5",
-      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "value": "nearly 30 percent",
+      "severity": "low",
+      "headline": "Turkey\u2019s minimum wage falls nearly 30 percent short of November hunger line - Turkish Minute",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODY3amw5cTMzeS1mbzVuRWlxMTBfc29SczVIQ2RscEFfS1pDUGg1VFJRYk42SElqVEQ4WmNST1NKWlhuX1VLcmZUZmlyelNEaUttUmFyR2xlUVljOF9fMlBFRENSMnNJLWVxd1VMOVNvVTBmZnRqcTlodU1PYnJ0Nm00R0ZMeFFCZ3lSN1h0ZkU5YmF2U1c1VDFoTkNKQnB6aGR4YkRBRXBUVjhZNFJVclZRT194S2_SAbwBQVVfeXFMUHlTN0NXQ1RRYy1QOGNuWldHdWJhRDRUWFpGRUJqRVFGcTUyWlJhTDVNd1VpSHFOSXM5MVVPZGJpWGh6QW9BZ2tRZmhQTVhiMXlKbERSczhZME9IVXF5aW44QlJQSXJ6dnNWenk0UVRRQ29wcllPY3JJRFlXTXBBb2R0MUxoTWd5R2JnMVpBS3lEVURndzRZWm55X3FPcmJqck1nTlM1X0dVZDNaVlpGWXJGaVlOWG5QWExqUmY?oc=5",
+      "published": "Mon, 30 Nov 2026 14:49:07 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -78,9 +136,24 @@
       ],
       "value": null,
       "severity": "low",
-      "headline": "No figure has been decided on the minimum wage; the decision has been postponed until July 16th - Cyprus Today - Bug\u00fcn K\u0131br\u0131s",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ2FKdnprRFo1dmFTMjlyeXBtb3lZd2NwM1R4eTlJWGNZUnNaTVZwc3hIS1hDZkVJbWtkZGt1aXV4WV9BcHJDVWhyekx6SkczbER4YkJKZk9TMmd4OC05aTRqSmppdGZ4XzVUUGNqelZxZUlEaUtCaWE0SUcwQWhUV3FOM3A4UQ?oc=5",
-      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "headline": "Turkish economy faces busy year-end with budget, wage talks, key data | Daily Sabah - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcng1aURGNVcxUHgxZUhNQzRVSm8xbFBveVl0WEJRYjFmTjF2U0k2UzltejRfVi1TWDVOTnIxZi1xVzNnNXh3aG1ESl9HWU5aUV9qak5CR1V6ajRuTkZuRFJ6d0Y5MnFMaVRUTERhMDhyNi12cWszZktkQWt0MFRKcDBwOFRrdnplVUdZMS1nenVzSl9zM1FteXVJYkk4X2h1bF9qWFZTTi1BRXd5bm9IdHRNWXRaQdIBtgFBVV95cUxOcng1aURGNVcxUHgxZUhNQzRVSm8xbFBveVl0WEJRYjFmTjF2U0k2UzltejRfVi1TWDVOTnIxZi1xVzNnNXh3aG1ESl9HWU5aUV9qak5CR1V6ajRuTkZuRFJ6d0Y5MnFMaVRUTERhMDhyNi12cWszZktkQWt0MFRKcDBwOFRrdnplVUdZMS1nenVzSl9zM1FteXVJYkk4X2h1bF9qWFZTTi1BRXd5bm9IdHRNWXRaQQ?oc=5",
+      "published": "Sun, 29 Nov 2026 12:09:35 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "low",
+      "headline": "Fidan says Turkish policy under Mecca pact aimed at Saudi defence, no decision on Yemen deployment - TRT World",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95TUpia0xYU0lhckxQd3EzdzZXV1RNS0xDTXRtMWZ3dHVMandRelduVTVqM2RqWmhUUTg1TEtnNFdjTXlNVmRWXzk5ZjFxWmc5NE5wTEU4Ylk?oc=5",
+      "published": "Sun, 22 Nov 2026 01:36:37 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -91,26 +164,11 @@
         "PA6",
         "Steel"
       ],
-      "value": "27 percent",
-      "severity": "medium",
-      "headline": "Turkey raises minimum wage by 27 percent, drawing sharp political backlash - Turkish Minute",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3VJWWwyQ2h5NWJrd3dacE5HdmlENWliWDQ3UUZjR1VOMlBVLXAtWEZnVUU1QVU0bXlPUHRPdlZfLThJQ3E2THRHSVRVQnF3cDkydDcySVczSnBuU0UyeTZHQkRhU1Bxa2JLckVSQ0YxOTZiZFNQbWJ6UDczNFdXT0o3NEx3S1lsNTVRR2Z6Wjh1YVhzM2ZEN0ticlViZWMzOE1IdGN4X1Z5eU4wMjlDWDNfbE5iUdIBuwFBVV95cUxNc3hFRU1PQUxEbkFUcjcxeVlWWno1dTN4QXlxZl9uNDFpcUlQdGotMTJQMDN3Yi05T09pX2pNQTZqVnNSdzR3ZmJMZWxpa0dHVVRSYThzTnpjazhjbTJYX2xYMFZsWHQ5dmR5R2h3dm9nUEdCNXl0QlVWOVpWX2RUVTkzNnFQSk5QTE9JeXRvMkpjcmNJZW8xUGZzOHRxOHpmT0I5blItS2Z2cjJwWmlmU3BSc3BPdzc2bU1j?oc=5",
-      "published": "Wed, 24 Dec 2025 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": "27%",
-      "severity": "medium",
-      "headline": "T\u00fcrkiye hikes minimum wage by 27% for 2026 | Daily Sabah - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeEt5a3pUZ0xvRHN5TFpBTml4RmtLU2VqdklyOGVsVUlvdy1mczVjSHZjYTAzd0VodWNQeVltNEFjS2JnclZlTndhZ0xuWDZXYlpvMFA4bDJJTGlfNUR3eFNNN1lLaHp6b0h6bHVNSXhKQUxTNnFCZmJNcldWRzA4Z2gxTkRzcmlVTXQzYmhB0gGTAUFVX3lxTFAzclBHS29xMG8zalJEQ1p3dlVCVHpSSEkwV0tKMmpPdy0zak1YSmt4QUd3UUFROGNJc0dTbGVCZUNvX0ZTaTdQOHZQNjdVTnZJS3FzRUdPTXpTMzFFZ2Qzcm1nV3Zhb0tQNmwwLUVDeVlpQkw2VjBvRVNmSUt1ejlBeFdCbGs1TXlVb2ExMmRiQXpnQQ?oc=5",
-      "published": "Tue, 23 Dec 2025 08:00:00 GMT",
+      "value": null,
+      "severity": "low",
+      "headline": "Minimum wage in the TRNC has been increased mid-year! The difference with Turkey is incredible - Haberler.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzhlRnhvLWRVbFdGZ2xEd2dxOGx3WllsemtJWlFtcUk1TTU3aDV0b2YyVVQ3WVNUVzVKZUVGaUNRQUpWbl9ualZWOWp2WTR3RGJPWDJsb2pUZnRLU1hQNjAyY1FwbU5oaEJPN3JQMy1SbVVhWG83aGlSbzVVa2FwaWtvOGlDVEk?oc=5",
+      "published": "Fri, 17 Jul 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -147,17 +205,17 @@
   ],
   "by_material": {
     "PP": {
-      "risk_factor": "Geopolitical supply disruption",
-      "value": null,
+      "risk_factor": "Red Sea shipping disruption",
+      "value": "453.5%",
       "severity": "high",
-      "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
+      "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
-      "risk_factor": "Geopolitical supply disruption",
-      "value": null,
+      "risk_factor": "Red Sea shipping disruption",
+      "value": "453.5%",
       "severity": "high",
-      "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
+      "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
       "method": "deepseek-v4-flash"
     },
     "Steel": {
