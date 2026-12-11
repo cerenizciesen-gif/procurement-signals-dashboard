@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:32:50+00:00",
+  "generated_at": "2026-12-11T21:41:09+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,17 +67,17 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-10T20:32:48+00:00",
+    "generated_at": "2026-12-11T21:41:06+00:00",
     "classification_method": "deepseek-v4-flash",
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.0954,
-      "rate_date": "2026-12-10",
-      "reference_rate": 50.1981,
-      "reference_date": "2026-11-10",
-      "change_pct": 1.79,
+      "rate": 51.1107,
+      "rate_date": "2026-12-11",
+      "reference_rate": 50.2282,
+      "reference_date": "2026-11-11",
+      "change_pct": 1.76,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -89,7 +89,7 @@
           "PA6",
           "PP"
         ],
-        "value": "up 300% from a year ago",
+        "value": "$10,000",
         "severity": "high",
         "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2p4MFduR0pmX25iWjI2bFFnYXRBZHZOYXNOaGxZYWs5RXFveWFFd1pCUlhtY0hINkRBS0pQQ0VsMWxlNFBULUZ5MXdhN3p6NWNqUl8taWVqMFlGeWVHclNIN1o2Sno4Z0I4RkdHZnRkckFXNGF3bVF5czQ5WUdqa19TQURzUkpTRG1sem1CRkpMLWxyekxXU082VFF0T180a1p5YUZ0QnU?oc=5",
@@ -112,28 +112,13 @@
         "method": "deepseek-v4-flash"
       },
       {
-        "risk_factor": "Geopolitical supply disruption",
-        "materials": [
-          "Steel",
-          "PA6",
-          "PP"
-        ],
-        "value": "$1,000 fee per container",
-        "severity": "high",
-        "headline": "Maersk adds $1,000 fee per container for Hormuz transits | Container news - Shipping Telegraph",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTlh4dTlEcE9QLXlIeWVzY2tVeFVZUnFZRUdBd0FMTkdRS2t6d2h2Z2tjVjBxZTU3TFphZ2lJOFMxSjBDRDdaSDZKblYyQ01Uc0Z6OHQzdWRJMTliWkpkX2hPSUdvS3JNMjBVSUo3ZzlYWW81THQ1V0dXWG54cjVsejI1dV9RejdlUTB2UXJfWno1TWVOQ3ZHOGw2d1lTTEkwSlE?oc=5",
-        "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-        "matched_on": null,
-        "method": "deepseek-v4-flash"
-      },
-      {
         "risk_factor": "Red Sea shipping disruption",
         "materials": [
           "PA6",
           "PP"
         ],
         "value": null,
-        "severity": "medium",
+        "severity": "low",
         "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
         "published": "Fri, 13 Nov 2026 08:00:00 GMT",
@@ -146,11 +131,25 @@
           "PA6",
           "PP"
         ],
-        "value": "453.5% YoY",
-        "severity": "high",
+        "value": "453.5%",
+        "severity": "medium",
         "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
         "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "matched_on": null,
+        "method": "deepseek-v4-flash"
+      },
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "low",
+        "headline": "News Gemini carriers target complete return to Suez transits by mid-January - The Loadstar",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkZfdmlTMl9OU3NReFRyQ2JtWEdFc2RXUDNPdkJRNkUzUG44dHlsVzVMYUxVejBxQkdOaHk3QjdMNGlRRjhhTWI2OEdMeEhIYUVObFJ4NERDa0h5bVZGUFJmVUc3RlVTcjhDOFpYWV9ZazJYbWdRMWkzMGFXT2RydnpXblAtZGJlVHVXUllvQjlody1jSkZxXzlSZw?oc=5",
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -186,7 +185,7 @@
       "driver_origin": "dataset",
       "detected_risk": {
         "risk_factor": "Red Sea shipping disruption",
-        "value": "up 300% from a year ago",
+        "value": "$10,000",
         "severity": "high",
         "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
         "method": "deepseek-v4-flash"
@@ -232,7 +231,7 @@
         "monthly_volatility_pct": 1.44,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The Turkish minimum wage increase of 15 percent is pushing local conversion costs up, and with PP prices already rising at an average of 1.18 percent per month over the last three months, current price levels will not hold. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000, so the buyer should conclude the purchase now, while the current price of EUR 1.17 per kg is still available.",
+      "negotiation_argument": "The 15 percent minimum wage increase raises local conversion costs, and with PP prices already up 1.18 percent on average per month over the last three months, current price levels will not hold. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000, so the buyer should conclude the purchase now at the current EUR 1.17 per kg.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -249,7 +248,7 @@
       "driver_origin": "dataset",
       "detected_risk": {
         "risk_factor": "Red Sea shipping disruption",
-        "value": "up 300% from a year ago",
+        "value": "$10,000",
         "severity": "high",
         "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
         "method": "deepseek-v4-flash"
@@ -295,7 +294,7 @@
         "monthly_volatility_pct": 0.77,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "Red Sea shipping disruption is raising freight costs by 20 percent, and that will feed into local list prices with a delay, which outweighs the recent downward trend of -0.86 percent per month. Waiting six months might save about EUR 178,061 on the annual volume, but that saving depends on prices that the freight increase is likely to reverse. The buyer should secure the 1,300 tons of PA6 now, before the freight-driven increase reaches local list prices.",
+      "negotiation_argument": "Red Sea shipping disruption is raising freight costs by 20 percent, and that will feed into local list prices with a delay, which outweighs the recent downward trend of -0.86 percent per month. Waiting six months might save about EUR 178,061 on the annual volume, but that saving depends on prices continuing to fall and would be exposed once freight-driven increases reach the market. The buyer should therefore secure the 1,300 tons of PA6 now, at the current EUR 2.64 per kg, before those increases are reflected in local list prices.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -312,9 +311,9 @@
       "driver_origin": "dataset",
       "detected_risk": {
         "risk_factor": "Geopolitical supply disruption",
-        "value": "$1,000 fee per container",
+        "value": null,
         "severity": "high",
-        "headline": "Maersk adds $1,000 fee per container for Hormuz transits | Container news - Shipping Telegraph",
+        "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
         "method": "deepseek-v4-flash"
       },
       "signal": "Delay",
@@ -358,7 +357,7 @@
         "monthly_volatility_pct": 0.79,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "Geopolitical supply disruption is a high-severity risk that can push steel costs sharply higher, and with the price already up and averaging +1.05 percent a month over the last three months, committing now risks buying at a peak. Although the rising trend argues against waiting, the volatility is extreme enough that we should delay the decision rather than lock in at current levels, accepting that a six-month delay could cost about EUR 246,230 extra on the annual volume. We should hold the position and revisit within the next six months.",
+      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can push steel costs sharply higher, and although the price trend is up with an average monthly change of +1.05 percent over the last three months, market volatility is extreme and committing now risks buying at a peak. Waiting six months could cost about EUR 246,230 extra on the annual volume of EUR 3,925,000, but that exposure is preferable to locking in at the top of a disrupted market. The buyer should hold the decision for six months and use that time to monitor the supply situation before committing volume.",
       "argument_source": "deepseek-v4-flash"
     }
   ]
