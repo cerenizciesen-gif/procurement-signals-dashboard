@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:22:54+00:00",
+  "generated_at": "2026-12-13T19:41:56+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
@@ -8,9 +8,9 @@
       "pair": "USD/TRY",
       "rate": 51.1107,
       "rate_date": "2026-12-11",
-      "reference_rate": 50.2595,
-      "reference_date": "2026-11-12",
-      "change_pct": 1.69,
+      "reference_rate": 50.283,
+      "reference_date": "2026-11-13",
+      "change_pct": 1.65,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -33,20 +33,6 @@
         "PA6",
         "PP"
       ],
-      "value": "$10,000",
-      "severity": "high",
-      "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2p4MFduR0pmX25iWjI2bFFnYXRBZHZOYXNOaGxZYWs5RXFveWFFd1pCUlhtY0hINkRBS0pQQ0VsMWxlNFBULUZ5MXdhN3p6NWNqUl8taWVqMFlGeWVHclNIN1o2Sno4Z0I4RkdHZnRkckFXNGF3bVF5czQ5WUdqa19TQURzUkpTRG1sem1CRkpMLWxyekxXU082VFF0T180a1p5YUZ0QnU?oc=5",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
       "value": null,
       "severity": "medium",
       "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
@@ -62,10 +48,24 @@
         "PP"
       ],
       "value": "453.5%",
-      "severity": "high",
+      "severity": "medium",
       "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
       "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Red Sea shipping disruption",
+      "materials": [
+        "PA6",
+        "PP"
+      ],
+      "value": "30%",
+      "severity": "medium",
+      "headline": "Red Sea return could see container freight rates slump by 30% next year, warns analyst - TradeWinds News",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX0pkaWRtdjRKeWpma185bUtPS1U5WDBKaUdMeXcxZkhYT041ZUdxRktiSHhDU0E3a3dkNjdWLXYyZUdaZ2tGU2d4NGJUNkVaNEMzLTN4anB0eHBWNzFUSkFOZ29icXI5aTBqR0dXVi1RNUx4em5SYmFONTdYZks2ekVEcTJiTmpvdl9zV3VETlpySVhpVllOZ0RxWE1RUXJFRHF3aVMwMnNuZVJORlRIU3c1SFB0Z18yb1JSWGhrTWhYNFFpOHdmR2RxUjAwbGRRZDVaeA?oc=5",
+      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -84,20 +84,6 @@
       "method": "deepseek-v4-flash"
     },
     {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "low",
-      "headline": "News Gemini carriers target complete return to Suez transits by mid-January - The Loadstar",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkZfdmlTMl9OU3NReFRyQ2JtWEdFc2RXUDNPdkJRNkUzUG44dHlsVzVMYUxVejBxQkdOaHk3QjdMNGlRRjhhTWI2OEdMeEhIYUVObFJ4NERDa0h5bVZGUFJmVUc3RlVTcjhDOFpYWV9ZazJYbWdRMWkzMGFXT2RydnpXblAtZGJlVHVXUllvQjlody1jSkZxXzlSZw?oc=5",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
       "risk_factor": "Turkey minimum wage increase",
       "materials": [
         "PP",
@@ -106,24 +92,9 @@
       ],
       "value": null,
       "severity": "low",
-      "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation | Daily Sabah - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F0gG0AUFVX3lxTE5vYmx6NjY3ZG1ER25kYVZDT0JoeDk3NzdpQ3VTMlRvNjdhWXAxLWRLZTBaY1JuQmlWTHA5QnpzMkxZcFN6SnFwMklRSDlxWXVueEUtRF8wdHg2clRnY2ZZVGpfZlNLdElPS0JzXzhhUkoxaDROWUNENFhTN015eERjTHdqYXR1a2IxQVNRcTl6T0VXaFhWcVF0VXIyVnlLbHhLUC1DWFJ1N3JrT2tGT3V1NXNYcg?oc=5",
+      "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F?oc=5",
       "published": "Wed, 09 Dec 2026 12:44:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "low",
-      "headline": "Turkey begins sensitive talks required to set 2027 minimum wage - IntelliNews",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlVYMkZZOXUyeDQydnpIU3UtZExDZ0xDRlhFOWFkQzc2a09hZU0wNFNRZGNvUXM3SmRmakFZdVk1WDlWaGRhWVQ4QVFJbnBoOEdvVERaN2xFbEhmX3ZlTWJOUnFFTlp0U2ViUnZkUjVkS3NOaHBYczJGX0xwNkNheGxHbWJydHA0MUdjXzBtZ0tweUdkMXRZ?oc=5",
-      "published": "Wed, 09 Dec 2026 23:27:35 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -181,24 +152,24 @@
       ],
       "value": null,
       "severity": "low",
-      "headline": "All eyes are on the minimum wage increase! There are 3 separate options on the table. - Haberler.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3R1ZUZuQWFsd3FSdVFBUVRNWWlHS3hmek1mOGo4Ym1zdFlIT1Z0aUZuRXR4UnN6b0h6eDNuc1hOemxjSjJhMTlSLUJxay1kYV9zMTZxSkJXOHg1eHY5ZmZkSXppOVoyTjRzajBsRkYtZDhGMVFQU1BrV3BhOXlaN25KYUhkY3M?oc=5",
-      "published": "Wed, 09 Dec 2026 08:25:11 GMT",
+      "headline": "Minimum wage commission to meet next week as T\u00fcrk-\u0130\u015f decision looms - hrme.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOHdEU0o0Ull0VDV1ZkNwZV95WDNzRm80VXJrdEY0cHpDVExRSmRvYnlQUmtpZnc0d2dxQ3p1bnlfdzcyaW9ndm5ZOE8zZERYNEhKaVJqOFRYdWx4MDlxSk82XzNNRTFWaWJtblp4TF9VWkh1MXlOLW5Lc0ItMHpqN3BqczdiUkJWN3ZrZTk5V0RjNHpLT3FxMVFCNFhKTDFlbzJwN2dST3pBVGZiQm1fbXlGelN0RVI5UXFESV9jSDFydXNqWGJBU0FIdzHSAdIBQVVfeXFMTklsYldyQVFkYzVIUVRBNUZxbkZkRUR1eTM4aGQyMVFsR3BCRzdydnlZN3pXOU9PTG1RQmotSWF3ME14UEZjb2I3VlRMUzhYZmtwWW1qQkZQVWpNWTBRTVlQOEdkVGFaem11Nmk3VUsxSGo2b2NEUXlDajR3MG5zUFM5WXRIMkxXV0pQTXh1TS1GYVN4em5YV1lQQWZyY0tETXAxOUducl9QakdiRS1LUXZvVko1UXdid0JtOUJfZWtBNEhkY1QyZEoxRHNxWWlPOTV3?oc=5",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
     {
-      "risk_factor": "Geopolitical supply disruption",
+      "risk_factor": "Turkey minimum wage increase",
       "materials": [
-        "Steel",
+        "PP",
         "PA6",
-        "PP"
+        "Steel"
       ],
       "value": null,
-      "severity": "medium",
-      "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGY4QmpNU3c3T1NRb2k2LVo1LWZqOXhObklSMEs5SEJGRHFWSlk5NFVnTFpQSElPcXBYUTc4YTYxbnpXSW1zWERac2JleUYzV244WWZJMEdIYnptSGlyenU4U1h3QUhZVi1zRG1DWVp2dDRUb1NxX3FsZ2N2ZnhpZUdvblpVWnJMYkpXODhBZXpxOFVLcUlLZk9LTmJ4R0M3TXM3TGl0Y2o4WklLNTd0eEJ3MFZ3R1RjRkE?oc=5",
-      "published": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "severity": "low",
+      "headline": "All eyes are on the minimum wage increase! There are 3 separate options on the table. - Haberler.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3R1ZUZuQWFsd3FSdVFBUVRNWWlHS3hmek1mOGo4Ym1zdFlIT1Z0aUZuRXR4UnN6b0h6eDNuc1hOemxjSjJhMTlSLUJxay1kYV9zMTZxSkJXOHg1eHY5ZmZkSXppOVoyTjRzajBsRkYtZDhGMVFQU1BrV3BhOXlaN25KYUhkY3M?oc=5",
+      "published": "Wed, 09 Dec 2026 08:25:11 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -231,21 +202,36 @@
       "published": "Tue, 21 Apr 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "high",
+      "headline": "Resin prices surge as Iran conflict triggers supply shock across plastics - Plastics News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTjd1VGU5S0hXR2ROajk4d3ExWDFWY2N5eXBXS2xQSWw4Qm5FTDNLTTNySThud0NGb1hPVHdmX1Z0Rk9leDlRVTRXN0RCUExzYWNNemtRSU5keV9jTDNBTWs3XzFuOE1MTWhSYkRGUFNEQUtDZC1PWDUtaFVpRjR3amhnRnp2UVZoWXJJa19Ha0ZvdlhR?oc=5",
+      "published": "Thu, 07 May 2026 07:00:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
     }
   ],
   "by_material": {
     "PP": {
-      "risk_factor": "Red Sea shipping disruption",
-      "value": "$10,000",
+      "risk_factor": "Geopolitical supply disruption",
+      "value": null,
       "severity": "high",
-      "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
+      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
-      "risk_factor": "Red Sea shipping disruption",
-      "value": "$10,000",
+      "risk_factor": "Geopolitical supply disruption",
+      "value": null,
       "severity": "high",
-      "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
+      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
       "method": "deepseek-v4-flash"
     },
     "Steel": {
