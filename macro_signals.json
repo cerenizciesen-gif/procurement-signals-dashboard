@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T19:41:56+00:00",
+  "generated_at": "2026-12-14T21:57:08+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.1107,
-      "rate_date": "2026-12-11",
+      "rate": 51.2305,
+      "rate_date": "2026-12-14",
       "reference_rate": 50.283,
       "reference_date": "2026-11-13",
-      "change_pct": 1.65,
+      "change_pct": 1.88,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -28,30 +28,17 @@
   },
   "findings": [
     {
-      "risk_factor": "Red Sea shipping disruption",
+      "risk_factor": "Geopolitical supply disruption",
       "materials": [
+        "Steel",
         "PA6",
         "PP"
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": "453.5%",
-      "severity": "medium",
-      "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
-      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "headline": "Hormuz crisis side effect: a sharp rise in container shipping rates - Lloyd's List",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1RIb2hueS14VmctdHo2VzloNTFzaEIyR0ZpRENCNlZ0M0Y5RFRoeGdRMklGMXFLYjJ2WlYyVlhqTDNJcENxZG1rT0F6ZEo1djR1bHBWcUlaS0dlbFdIYW5CNk1yek5XTGhXM1puQV85SWcxSGVnYzRyWngybmtTZThHdUx0SGRTa2pyUk54TTFSXzBJS1VReHh1YzNabDRhamtVOVpn?oc=5",
+      "published": "Fri, 29 May 2026 20:16:08 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -76,10 +63,10 @@
         "PP"
       ],
       "value": null,
-      "severity": "low",
-      "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "severity": "high",
+      "headline": "Shippers bear the brunt, as Red Sea crisis escalates - Maritime Gateway",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjlZZlRnbmdkdEpDSVc2NHZaTXZfaXhuc2Z4eGZuUGkwemVaY0RqdVRpZWV3Vkgyb2hFcGpjakZPeXM4SE5wYnA5eTRTTlZhUXhnaXZfbUtFMjcwRWN5UlUxUkI2bVppSVpkbDF5a3FaWWZUMkJEY2x3Mm53YlJJc2pSQWwzdGxicDFrRXFRYy1XQQ?oc=5",
+      "published": "Sun, 13 Dec 2026 18:17:50 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -92,9 +79,9 @@
       ],
       "value": null,
       "severity": "low",
-      "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F?oc=5",
-      "published": "Wed, 09 Dec 2026 12:44:00 GMT",
+      "headline": "Businesses warned against price hikes as T\u00fcrkiye's minimum wage talks go on - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNclVLZXpGVGdVN3lYU0ZKY3JrengwRVBHY3VyZU85VDJpZXhnOWJyYjc1VFJMNEtzNzBNYmdHd3NTUENTbFZmT3FvUHJXeVVsSkxGXzUtcFZtYklvR3dTamYxYTltNm9WMnhrdFhsc1JmZzNwVVNOQ00xTnBiTW05SEhKV2JKU3RWLTBkSDlEaE1wMXR0S3p5WkhFdUlPcmZVT2RON3BKejA2b2hVTmxpcTlNb044QVo4YUE?oc=5",
+      "published": "Mon, 14 Dec 2026 11:15:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -120,11 +107,11 @@
         "PA6",
         "Steel"
       ],
-      "value": "28.4% to 35%",
-      "severity": "medium",
-      "headline": "2027 Minimum Wage Talks Begin: Five Scenarios Ranging from 28.4% to 35% on the Table - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwam50MjB1bmRmVjQybDVFNkQyc1dmV3JkaUhXcnA0c3p5RzVqM25IcEJCNU5qeE5ndHdubW9YbVo5NDFLd3plX1pqaEVFSEtOTXNrOGhWSDZzZGU4NWFTNUR3emJwMHFNdjN0cElpX0YwUVNhdnc?oc=5",
-      "published": "Wed, 09 Dec 2026 07:25:00 GMT",
+      "value": null,
+      "severity": "low",
+      "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F?oc=5",
+      "published": "Wed, 09 Dec 2026 12:44:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -135,11 +122,11 @@
         "PA6",
         "Steel"
       ],
-      "value": null,
-      "severity": "low",
-      "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1Ug?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "value": "28.4% to 35%",
+      "severity": "medium",
+      "headline": "2027 Minimum Wage Talks Begin: Five Scenarios Ranging from 28.4% to 35% on the Table - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwam50MjB1bmRmVjQybDVFNkQyc1dmV3JkaUhXcnA0c3p5RzVqM25IcEJCNU5qeE5ndHdubW9YbVo5NDFLd3plX1pqaEVFSEtOTXNrOGhWSDZzZGU4NWFTNUR3emJwMHFNdjN0cElpX0YwUVNhdnc?oc=5",
+      "published": "Wed, 09 Dec 2026 07:25:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -202,36 +189,21 @@
       "published": "Tue, 21 Apr 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Geopolitical supply disruption",
-      "materials": [
-        "Steel",
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "high",
-      "headline": "Resin prices surge as Iran conflict triggers supply shock across plastics - Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTjd1VGU5S0hXR2ROajk4d3ExWDFWY2N5eXBXS2xQSWw4Qm5FTDNLTTNySThud0NGb1hPVHdmX1Z0Rk9leDlRVTRXN0RCUExzYWNNemtRSU5keV9jTDNBTWs3XzFuOE1MTWhSYkRGUFNEQUtDZC1PWDUtaFVpRjR3amhnRnp2UVZoWXJJa19Ha0ZvdlhR?oc=5",
-      "published": "Thu, 07 May 2026 07:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
     }
   ],
   "by_material": {
     "PP": {
-      "risk_factor": "Geopolitical supply disruption",
+      "risk_factor": "Red Sea shipping disruption",
       "value": null,
       "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+      "headline": "Shippers bear the brunt, as Red Sea crisis escalates - Maritime Gateway",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
-      "risk_factor": "Geopolitical supply disruption",
+      "risk_factor": "Red Sea shipping disruption",
       "value": null,
       "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+      "headline": "Shippers bear the brunt, as Red Sea crisis escalates - Maritime Gateway",
       "method": "deepseek-v4-flash"
     },
     "Steel": {

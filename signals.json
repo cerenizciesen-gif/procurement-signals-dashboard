@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:41:59+00:00",
+  "generated_at": "2026-12-14T21:57:11+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,47 +67,34 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-13T19:41:56+00:00",
+    "generated_at": "2026-12-14T21:57:08+00:00",
     "classification_method": "deepseek-v4-flash",
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.1107,
-      "rate_date": "2026-12-11",
+      "rate": 51.2305,
+      "rate_date": "2026-12-14",
       "reference_rate": 50.283,
       "reference_date": "2026-11-13",
-      "change_pct": 1.65,
+      "change_pct": 1.88,
       "lookback_days": 30,
       "is_risk": false
     },
     "headlines_screened": 24,
     "findings": [
       {
-        "risk_factor": "Red Sea shipping disruption",
+        "risk_factor": "Geopolitical supply disruption",
         "materials": [
+          "Steel",
           "PA6",
           "PP"
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "matched_on": null,
-        "method": "deepseek-v4-flash"
-      },
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": "453.5%",
-        "severity": "medium",
-        "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
-        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "headline": "Hormuz crisis side effect: a sharp rise in container shipping rates - Lloyd's List",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1RIb2hueS14VmctdHo2VzloNTFzaEIyR0ZpRENCNlZ0M0Y5RFRoeGdRMklGMXFLYjJ2WlYyVlhqTDNJcENxZG1rT0F6ZEo1djR1bHBWcUlaS0dlbFdIYW5CNk1yek5XTGhXM1puQV85SWcxSGVnYzRyWngybmtTZThHdUx0SGRTa2pyUk54TTFSXzBJS1VReHh1YzNabDRhamtVOVpn?oc=5",
+        "published": "Fri, 29 May 2026 20:16:08 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -132,10 +119,10 @@
           "PP"
         ],
         "value": null,
-        "severity": "low",
-        "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
-        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "severity": "high",
+        "headline": "Shippers bear the brunt, as Red Sea crisis escalates - Maritime Gateway",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjlZZlRnbmdkdEpDSVc2NHZaTXZfaXhuc2Z4eGZuUGkwemVaY0RqdVRpZWV3Vkgyb2hFcGpjakZPeXM4SE5wYnA5eTRTTlZhUXhnaXZfbUtFMjcwRWN5UlUxUkI2bVppSVpkbDF5a3FaWWZUMkJEY2x3Mm53YlJJc2pSQWwzdGxicDFrRXFRYy1XQQ?oc=5",
+        "published": "Sun, 13 Dec 2026 18:17:50 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -148,9 +135,9 @@
         ],
         "value": null,
         "severity": "low",
-        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation - Daily Sabah",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F?oc=5",
-        "published": "Wed, 09 Dec 2026 12:44:00 GMT",
+        "headline": "Businesses warned against price hikes as T\u00fcrkiye's minimum wage talks go on - Daily Sabah",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNclVLZXpGVGdVN3lYU0ZKY3JrengwRVBHY3VyZU85VDJpZXhnOWJyYjc1VFJMNEtzNzBNYmdHd3NTUENTbFZmT3FvUHJXeVVsSkxGXzUtcFZtYklvR3dTamYxYTltNm9WMnhrdFhsc1JmZzNwVVNOQ00xTnBiTW05SEhKV2JKU3RWLTBkSDlEaE1wMXR0S3p5WkhFdUlPcmZVT2RON3BKejA2b2hVTmxpcTlNb044QVo4YUE?oc=5",
+        "published": "Mon, 14 Dec 2026 11:15:00 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -166,6 +153,21 @@
         "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
         "published": "Wed, 09 Dec 2026 07:45:14 GMT",
+        "matched_on": null,
+        "method": "deepseek-v4-flash"
+      },
+      {
+        "risk_factor": "Turkey minimum wage increase",
+        "materials": [
+          "PP",
+          "PA6",
+          "Steel"
+        ],
+        "value": null,
+        "severity": "low",
+        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation - Daily Sabah",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F?oc=5",
+        "published": "Wed, 09 Dec 2026 12:44:00 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       }
@@ -185,10 +187,10 @@
       "driver_value": "+15%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Geopolitical supply disruption",
+        "risk_factor": "Red Sea shipping disruption",
         "value": null,
         "severity": "high",
-        "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+        "headline": "Shippers bear the brunt, as Red Sea crisis escalates - Maritime Gateway",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -232,7 +234,7 @@
         "monthly_volatility_pct": 1.44,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The 15% minimum wage increase raises local conversion costs, and with PP prices already up an average of 1.18% per month over the last three months, current price levels will not hold. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000, so the buyer should agree the purchase now.",
+      "negotiation_argument": "The Turkey minimum wage increase of 15% raises local conversion costs, and with PP prices already up an average of 1.18 percent per month over the last three months, the current price of EUR 1.17 per kg will not hold. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of 600 tons. The buyer should secure the volume now, at the current price level, rather than accept that exposure.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -248,10 +250,10 @@
       "driver_value": "Freight costs +20%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Geopolitical supply disruption",
+        "risk_factor": "Red Sea shipping disruption",
         "value": null,
         "severity": "high",
-        "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+        "headline": "Shippers bear the brunt, as Red Sea crisis escalates - Maritime Gateway",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -295,7 +297,7 @@
         "monthly_volatility_pct": 0.77,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "Red Sea shipping disruption is pushing freight costs up by 20 percent, and that increase will feed into local PA6 list prices with a delay, so the recent downward trend of -0.86 percent per month should not be read as a reason to wait. Although delaying the decision by six months would save about EUR 178,061 on the annual volume of 1,300 tons, that saving depends on prices that the freight-driven increase has not yet reached. The buyer should therefore secure the volume now, before the freight effect appears in local list prices.",
+      "negotiation_argument": "Red Sea shipping disruption is pushing freight costs up by 20 percent, and that increase will feed into local PA6 list prices with a delay, so the recent downward trend of -0.86 percent per month should not be read as a reason to wait. Although delaying the decision by six months would save about EUR 178,061 on the annual volume, that saving rests on the current falling trend holding, which the freight-driven cost pressure makes unlikely. The buyer should therefore secure the 1,300 tons of annual PA6 volume now, before the freight increase is reflected in local prices.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -358,7 +360,7 @@
         "monthly_volatility_pct": 0.79,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can push steel costs sharply higher, and although prices rose about 1.05 percent per month over the last three months, committing now risks buying at a peak. The buyer should therefore delay the decision despite the rising trend, accepting that a six-month delay could cost about EUR 246,230 extra on the annual volume.",
+      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can distort steel availability and push cost sharply in either direction, and with the price already up an average of 1.05 percent per month over the last three months, committing now risks buying at a peak. Although the rising trend argues against waiting, the volatility is extreme enough that the buyer should hold the decision for six months rather than lock in at EUR 785.0 per ton today. The buyer should tell the supplier that the delay is deliberate and that the roughly EUR 246,230 exposure on the annual volume is accepted as the cost of avoiding a worse entry point.",
       "argument_source": "deepseek-v4-flash"
     }
   ]
