@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:46:41+00:00",
+  "generated_at": "2026-12-17T11:26:20+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,7 +67,7 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-16T15:46:38+00:00",
+    "generated_at": "2026-12-17T11:26:16+00:00",
     "classification_method": "deepseek-v4-flash",
     "exchange_rate": {
       "available": true,
@@ -75,9 +75,9 @@
       "pair": "USD/TRY",
       "rate": 51.2805,
       "rate_date": "2026-12-16",
-      "reference_rate": 50.3942,
-      "reference_date": "2026-11-16",
-      "change_pct": 1.76,
+      "reference_rate": 50.4199,
+      "reference_date": "2026-11-17",
+      "change_pct": 1.71,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -103,11 +103,11 @@
           "PA6",
           "PP"
         ],
-        "value": "50%",
+        "value": null,
         "severity": "medium",
-        "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - FreightWaves",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjdmako4QzByallQUWF2QnVoQzdNTHhzUndVa1d2MXdRbWU3OTQwaXVvSEFvaVlheTJQazduOWFRbHFrZmpfanZNX2RVR20zSDhERFpkVU1qekxxbEl1aWZqZTNyS0psWlZVd3lCWVZtX2xmVGkxM2wzZzRITnRjSzY4VDNkV2hWWVBacm5LSFl3Z0p0Y2hOLTFuN1JHcDVWRXppYTlBRGtCY2tsQjd1ZXNieVg?oc=5",
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
+        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -117,11 +117,11 @@
           "PA6",
           "PP"
         ],
-        "value": null,
+        "value": "50%",
         "severity": "medium",
-        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - FreightWaves",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWjdmako4QzByallQUWF2QnVoQzdNTHhzUndVa1d2MXdRbWU3OTQwaXVvSEFvaVlheTJQazduOWFRbHFrZmpfanZNX2RVR20zSDhERFpkVU1qekxxbEl1aWZqZTNyS0psWlZVd3lCWVZtX2xmVGkxM2wzZzRITnRjSzY4VDNkV2hWWVBacm5LSFl3Z0p0Y2hOLTFuN1JHcDVWRXppYTlBRGtCY2tsQjd1ZXNieVg?oc=5",
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -162,9 +162,9 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Shippers bear the brunt, as Red Sea crisis escalates - Maritime Gateway",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjlZZlRnbmdkdEpDSVc2NHZaTXZfaXhuc2Z4eGZuUGkwemVaY0RqdVRpZWV3Vkgyb2hFcGpjakZPeXM4SE5wYnA5eTRTTlZhUXhnaXZfbUtFMjcwRWN5UlUxUkI2bVppSVpkbDF5a3FaWWZUMkJEY2x3Mm53YlJJc2pSQWwzdGxicDFrRXFRYy1XQQ?oc=5",
-        "published": "Sun, 13 Dec 2026 18:17:50 GMT",
+        "headline": "Ocean freight market turns red hot, prompting freight rate rally - Scan Global Logistics",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYU5Cc0o3ZlBMSXlKMnVLOWJsUndjU2VJdnRaNnVlOHBvNnk0cHMzT3JQRlVzcmpLR0FuWVQyVFk1dF9RVlo0Vm1fUHM3STdqSzNWRzZRSEhtbFB0bjJJc0otNEtiM2d6VXF2YTdqVGVtcVdNWWp1dnRfVHExeEg3MVNYc2xFVHRVRWE2bEZ0NmlPUjZtbTBR?oc=5",
+        "published": "Wed, 08 Jul 2026 07:00:00 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       }
@@ -231,7 +231,7 @@
         "monthly_volatility_pct": 1.44,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The Turkey minimum wage increase of 15% raises local conversion costs, and with PP prices already up an average of 1.18 percent per month over the last three months, current price levels will not hold. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000, so the buyer should secure the 600 tons per year at today's EUR 1.17 per kg and conclude the purchase now.",
+      "negotiation_argument": "The Turkey minimum wage increase of 15% raises local conversion costs, and with PP prices already up an average of 1.18 percent per month over the last three months, the current price of EUR 1.17 per kg will not hold. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000. The buyer should secure the 600 tons per year at current price levels now, before the wage-driven cost increase is passed through.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -294,7 +294,7 @@
         "monthly_volatility_pct": 0.77,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The macro risk is Red Sea shipping disruption, with freight costs up 20 percent, which will feed into local list prices with a delay and raise your landed cost on PA6. Although the price trend is down and a six-month delay would save about EUR 178,061 on the annual volume, that saving is exposed to the freight-driven increase once it reaches list prices. The buyer should therefore secure the volume now and close the purchase within the current month.",
+      "negotiation_argument": "Red Sea shipping disruption is pushing freight costs up by 20 percent, and that increase will feed into local list prices with a delay, so the recent downward trend of -0.86 percent per month should not be read as a reason to wait. Although delaying the decision by six months would save about EUR 178,061 on the annual volume, that saving rests on the current falling trend holding, which the freight-driven cost pressure makes unlikely. The buyer should therefore secure the 1,300 tons of PA6 now, before the freight increase is reflected in local prices.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -357,7 +357,7 @@
         "monthly_volatility_pct": 0.79,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten steel availability and push cost higher, and while the rising trend of +1.05 percent average monthly change over the last three months argues against waiting, market volatility is extreme and committing now risks buying at a peak. The buyer should therefore delay the commitment and hold the current position in the supplier conversation, accepting that a six-month delay would cost about EUR 246,230 extra on the annual volume of EUR 3,925,000.",
+      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten steel availability and push cost higher, and the price trend is already up with an average monthly change of +1.05 percent over the last three months. Even so, market volatility is extreme, so committing now risks buying at a peak, and the buyer should hold the decision and delay the commitment by six months. Waiting carries a cost of about EUR 246,230 extra on the annual volume, which is the price of avoiding a peak purchase under this risk.",
       "argument_source": "deepseek-v4-flash"
     }
   ]
