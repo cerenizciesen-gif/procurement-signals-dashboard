@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17T11:26:16+00:00",
+  "generated_at": "2026-12-18T10:56:03+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.2805,
-      "rate_date": "2026-12-16",
-      "reference_rate": 50.4199,
-      "reference_date": "2026-11-17",
+      "rate": 51.3053,
+      "rate_date": "2026-12-17",
+      "reference_rate": 50.4444,
+      "reference_date": "2026-11-18",
       "change_pct": 1.71,
       "lookback_days": 30,
       "is_risk": false
@@ -22,7 +22,9 @@
         "polypropylene polyamide resin supply Europe",
         "export ban sanctions raw material supply disruption"
       ],
-      "unavailable_queries": [],
+      "unavailable_queries": [
+        "polypropylene polyamide resin supply Europe"
+      ],
       "headlines_screened": 24
     }
   },
@@ -120,7 +122,7 @@
         "Steel"
       ],
       "value": null,
-      "severity": "low",
+      "severity": "medium",
       "headline": "Businesses warned against price hikes as T\u00fcrkiye's minimum wage talks go on | Daily Sabah - Daily Sabah",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNclVLZXpGVGdVN3lYU0ZKY3JrengwRVBHY3VyZU85VDJpZXhnOWJyYjc1VFJMNEtzNzBNYmdHd3NTUENTbFZmT3FvUHJXeVVsSkxGXzUtcFZtYklvR3dTamYxYTltNm9WMnhrdFhsc1JmZzNwVVNOQ00xTnBiTW05SEhKV2JKU3RWLTBkSDlEaE1wMXR0S3p5WkhFdUlPcmZVT2RON3BKejA2b2hVTmxpcTlNb044QVo4YUHSAb8BQVVfeXFMTzk3MmE2RmNCYXJSQzhUZVg5dGZic0t2ckIyQnQ0N0NMb0VXOEp0cEZXNHVJV2xoSE5SWGJwQUtQN3RjU1lMS0VZYmhCV2N5b2hqVm9xMkFRcDRKSXplQWRIRTE1TGozMzlMOTNJSUpzUkhNemdWM1VoTExuT0paYlVlOVMzcmloenU3LXp3MjJXdU44VjQzVWE2Z3ZmVHAtN0RDWnZpMHdycEc5MFgzb21vSGtEUUxQc19Xb0ZBaGs?oc=5",
       "published": "Mon, 14 Dec 2026 11:15:00 GMT",
@@ -150,10 +152,10 @@
         "Steel"
       ],
       "value": null,
-      "severity": "low",
+      "severity": "medium",
       "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
-      "published": "Wed, 09 Dec 2026 07:45:14 GMT",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -165,10 +167,10 @@
         "Steel"
       ],
       "value": null,
-      "severity": "low",
-      "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F?oc=5",
-      "published": "Wed, 09 Dec 2026 12:44:00 GMT",
+      "severity": "medium",
+      "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1Ug?oc=5",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -195,10 +197,40 @@
         "Steel"
       ],
       "value": null,
+      "severity": "medium",
+      "headline": "Turkey begins sensitive talks required to set 2027 minimum wage - IntelliNews",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlVYMkZZOXUyeDQydnpIU3UtZExDZ0xDRlhFOWFkQzc2a09hZU0wNFNRZGNvUXM3SmRmakFZdVk1WDlWaGRhWVQ4QVFJbnBoOEdvVERaN2xFbEhmX3ZlTWJOUnFFTlp0U2ViUnZkUjVkS3NOaHBYczJGX0xwNkNheGxHbWJydHA0MUdjXzBtZ0tweUdkMXRZ?oc=5",
+      "published": "Wed, 09 Dec 2026 23:32:44 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "How Russia's 3-Month Chemical Export Ban Reveals a Supply Crisis With Military Stakes - UNITED24 Media",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlduWUhfNGR4TGc4QWU2eWVKVkpPbjZOS3dEam5hdjBCT0h6MDlWeV9UckhSQWk3QlNJVHNiMFhfb21weUpNLXlHbjlNYjFkbFUwUW1BTUNEODRTYXdSMjV5Q1hWemxENmx1TVdWTmF4TGs0amFlUnh3bXo0alFNeTBwUlhMX1BkcW5PTU16cnZBVWVDN0w0R1dkUUFCak9rMVVnUUFzZktSY19LTU0yTGtZbkIwajZUTXZBUFJ3OA?oc=5",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
       "severity": "low",
-      "headline": "T\u00fcrkiye kicks off minimum wage debate as main scenarios unfold - T\u00fcrkiye Today",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWlhQeGtQRHNzanB0RFVXNXlQQ2dkWDZoNXVpdEFjVGxjcm1CaHQyOGIwLWgySVlsNEdIQldnODJmczQ5QXFDdy0xcnBTdmZwVV9kczM1MGVfNl93cWRGMk1ZLVJfNWhZb09OWFZOV2tFRHRtMFAtRGJ5Tk16ZkZfNzhja0cxb0R2WTZZQXBPSkRXcDFtVDBVSjRJMC1MeFJ4QzBwRkpyVDd3WnhG?oc=5",
-      "published": "Wed, 09 Dec 2026 08:23:05 GMT",
+      "headline": "EU Lawmakers Back Alumina Sanctions Push - Organized Crime and Corruption Reporting Project | OCCRP",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54Tmt4ZTF6aUxBcTNMbGhmamdjdHNzdmtVYjZ5Uk5kbnFoS215ZHEyMVRCbjBKZGxGYjVma3QwVm5lVHpTUG00NWdyTl9SdV8zdXUtcmNfUHZxb1U3V1R6cHV4bk1oaHUxYnZMYVVkUnlvaUdxcjk5bm5R?oc=5",
+      "published": "Wed, 08 Jul 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -210,10 +242,10 @@
         "PP"
       ],
       "value": null,
-      "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHAyS2dPMm9PMWdudW5FSUw2Mk5OQllpU2xkTEMxb0R3T015Vk9fMXY0cEFobGR0UnZPRldYSzg2WS1UbURHUlQ5RUxsNGNRTk1KQVliYWZmc3VnYjJqY3ZIaTRzc0lIYXo2SXFHakY4UmJEaEtMb1JuWUxBSERTd0J4NFltdVBEVEY0eTBZclYzeTdnZjdN?oc=5",
-      "published": "Tue, 17 Mar 2026 07:00:00 GMT",
+      "severity": "low",
+      "headline": "Aughinish Alumina dodges proposed EU sanctions as 22nd Russia package takes shape - AL Circle",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWxuWjFDMERSelhSUXlXX3Zwd2hhcDNkWmVRR3VSR1g3OENEMmU0ZHRUdzdZOENFTVZmbExqbWlEUEtpRjFyWHRjS05HZnA1c3JOTDBkTXNVMnVOM2x4R2JOZWRLeElFZll4aFZnOFVDWFVNbDVvM055Ui1CaEU1X3FSZXVsZlFmN2ozdFRCb2liWkJjSFN4WEN5OXRJS3M1dnBvaGtaUEs1SnlGZTI2U1JsM1pXQ2dCaUE?oc=5",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -225,49 +257,34 @@
         "PP"
       ],
       "value": null,
-      "severity": "high",
-      "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGY4QmpNU3c3T1NRb2k2LVo1LWZqOXhObklSMEs5SEJGRHFWSlk5NFVnTFpQSElPcXBYUTc4YTYxbnpXSW1zWERac2JleUYzV244WWZJMEdIYnptSGlyenU4U1h3QUhZVi1zRG1DWVp2dDRUb1NxX3FsZ2N2ZnhpZUdvblpVWnJMYkpXODhBZXpxOFVLcUlLZk9LTmJ4R0M3TXM3TGl0Y2o4WklLNTd0eEJ3MFZ3R1RjRkE?oc=5",
-      "published": "Tue, 21 Apr 2026 07:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Geopolitical supply disruption",
-      "materials": [
-        "Steel",
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "high",
-      "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXVIcS02R0lVNkJzM2NVLUdtdVhPb1lpVURjYWZZaTVFRnVsWUUxWElMZHRsQ3M0bU9RdHdfekhVUWYyQThLVEd2bEJ1cTd4V1drak9ZVmN3NzVqaVY4QUJQY2tqLWdaWEhURThyQTJ4TEFMS1BicHY4aEhUOV9Hd2ZxekhQa1BkUDk2NE9wNUkwcUE?oc=5",
-      "published": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "severity": "medium",
+      "headline": "China issues temporary helium export ban as Iran war strains global supplies - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNm42Tzk1R25tR2prX1ZydFZ5OWFvM0JyMkI3Yk5aRWFYdHJNbVExRGRfa2ZjR0NPTE5qSGEzRjNrWDhoU0Rtd1NCeGwyN1ZJbWNwalVVZG85TGpBNGNwM3ZabkRkVmM2eV84aHJWckFodG9NVVNSeHBOcHU3SjRFRExuNzBPYURKM1hEYzhPbEFZWEdRM2ZzcVd3VktWTzE1UDBpY01n0gGmAUFVX3lxTFBEczhpNER1TjdhdTllSnNvNDY3X0pwY0hPTXM0Q2YzYjZ2MTcyN1czdlVlcks0Umx2dmctaU4xOVVndEk5Q3EwVTFlQklsc1hTOE5odGFCNU5ldlZuRURoUDJpM3c3TVJBSmpZTDFPby1HcjgxMXBPOWZXUU9jNUtDeURxVzd2STFHTXFtNUlIcjNDakNKeTdWTzVBTTZXeTI4WXE1Z3c?oc=5",
+      "published": "Fri, 10 Jul 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     }
   ],
   "by_material": {
     "PP": {
-      "risk_factor": "Geopolitical supply disruption",
-      "value": null,
-      "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+      "risk_factor": "Red Sea shipping disruption",
+      "value": "30%",
+      "severity": "medium",
+      "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
-      "risk_factor": "Geopolitical supply disruption",
-      "value": null,
-      "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+      "risk_factor": "Red Sea shipping disruption",
+      "value": "30%",
+      "severity": "medium",
+      "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
       "method": "deepseek-v4-flash"
     },
     "Steel": {
       "risk_factor": "Geopolitical supply disruption",
       "value": null,
-      "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+      "severity": "medium",
+      "headline": "Hormuz crisis side effect: a sharp rise in container shipping rates - Lloyd's List",
       "method": "deepseek-v4-flash"
     }
   }
