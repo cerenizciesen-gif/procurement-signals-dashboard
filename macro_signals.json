@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T12:23:28+00:00",
+  "generated_at": "2026-12-23T11:58:32+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.4406,
-      "rate_date": "2026-12-21",
-      "reference_rate": 50.4936,
-      "reference_date": "2026-11-20",
-      "change_pct": 1.88,
+      "rate": 51.467,
+      "rate_date": "2026-12-22",
+      "reference_rate": 50.6026,
+      "reference_date": "2026-11-23",
+      "change_pct": 1.71,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -33,6 +33,20 @@
         "PA6",
         "PP"
       ],
+      "value": "30%",
+      "severity": "medium",
+      "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
+      "published": "Thu, 05 Nov 2026 12:25:01 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Red Sea shipping disruption",
+      "materials": [
+        "PA6",
+        "PP"
+      ],
       "value": null,
       "severity": "medium",
       "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
@@ -49,23 +63,9 @@
       ],
       "value": null,
       "severity": "low",
-      "headline": "Weekly ocean freight market update: 27 November 2026 - Xeneta",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WYURuSGkwYmhqSUZJd1l1dHRaOENNR2d3bUJIQTBXMEpfcDdDSzZ1UlRjS0F3NDh1UG9FdHV2RHpTWEllU1F2eGFkQ19pTFhidWNBSmcyS21xMF9MX0t3MmhWY1ZUM2lWMjlVZHozMHdrdW1q?oc=5",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": "$10,000",
-      "severity": "high",
-      "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2p4MFduR0pmX25iWjI2bFFnYXRBZHZOYXNOaGxZYWs5RXFveWFFd1pCUlhtY0hINkRBS0pQQ0VsMWxlNFBULUZ5MXdhN3p6NWNqUl8taWVqMFlGeWVHclNIN1o2Sno4Z0I4RkdHZnRkckFXNGF3bVF5czQ5WUdqa19TQURzUkpTRG1sem1CRkpMLWxyekxXU082VFF0T180a1p5YUZ0QnU?oc=5",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "headline": "Why container rates are climbing despite cooling demand - FreightWaves",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2hja1JPTF9ULU5jdUtib0pSTTZidi1PYkJsbFBMU2tLekc1RHlnQ3FvVmRuTTF3YUNRdGZ3b2lBcDYxaG9aajFiYjV5SFItNkhUSVQxTkJfaXdOMDhsMjgyUU1LRXo0am9WenVPS0tqakJEWk5EX0RnUmNiMncyeGswRmNBZTc5UF9adEY3cW9hcW8?oc=5",
+      "published": "Thu, 29 Oct 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -76,7 +76,7 @@
         "PP"
       ],
       "value": "50%",
-      "severity": "medium",
+      "severity": "low",
       "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnJaNHhNS29TelgtYy1fSWF6cVY2cUpnakJTTnIyTjNRaEFCQjNPa1JVSUdtODB5ejF1UnZWWVRHZkd1cGdZOVVOcHJFd0JITkhNb1lJTzBzVEJFYnM3RmxRUmhGNHRCZUxVN3FDd3UzQ0FtQW1acjhQN1BqNU95cUpPcmkxMHRVUWFNLV9xNGJWdGt2Y3hGaWZNdHRQRUs3RE9icw?oc=5",
       "published": "Tue, 17 Nov 2026 08:00:00 GMT",
@@ -118,11 +118,11 @@
         "PA6",
         "Steel"
       ],
-      "value": null,
+      "value": "30%",
       "severity": "medium",
-      "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1Ug?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWExmejNjWE82N1VnLWkzdnVBSnFVWlJyLU5SS28tNk5DSFp2TXFIQzhzdjUzRHY5MmRlUHZGVE9kZ3FZLTdzSkNWVFNYQWVISklVbkN4THc1cnJlSWtHTzlkalBwU0RyR3VVcGpldldXYWt1bjBpWFhxUmtoR3hTRFAyNmJ2V1lIdVRvUEx1NDcwU242d3cxakcxU1JkTUwtRmI0?oc=5",
+      "published": "Tue, 22 Dec 2026 17:47:13 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -134,7 +134,22 @@
         "Steel"
       ],
       "value": null,
-      "severity": "medium",
+      "severity": "low",
+      "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation | Daily Sabah - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F0gG0AUFVX3lxTE5vYmx6NjY3ZG1ER25kYVZDT0JoeDk3NzdpQ3VTMlRvNjdhWXAxLWRLZTBaY1JuQmlWTHA5QnpzMkxZcFN6SnFwMklRSDlxWXVueEUtRF8wdHg2clRnY2ZZVGpfZlNLdElPS0JzXzhhUkoxaDROWUNENFhTN015eERjTHdqYXR1a2IxQVNRcTl6T0VXaFhWcVF0VXIyVnlLbHhLUC1DWFJ1N3JrT2tGT3V1NXNYcg?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Turkey minimum wage increase",
+      "materials": [
+        "PP",
+        "PA6",
+        "Steel"
+      ],
+      "value": null,
+      "severity": "low",
       "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
@@ -149,7 +164,7 @@
         "Steel"
       ],
       "value": "TL 46,000",
-      "severity": "medium",
+      "severity": "low",
       "headline": "T\u00fcrkiye's 6.9 Million Minimum Wage Earners Await 2027 Raise as T\u00fcrk-\u0130\u015f Demands TL 46,000 (About $900) - Metaintro",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkJseEJnc3Y4bEpzMHFzSGdjNDRQanNZZEd2Zl9aQkN3cnBrbUpLaDM2TlhJZXVNYWpfa2NPU0JaMG1ydGZpV2dQd1RQSnJLaDg4NG5laHJVQ1JUcDgtOFVHN1pXQi1QVWxIa1dabi13SWJsTU9kekNEanhva0MxUjNoVU1rMTJackpHWWR6V3U?oc=5",
       "published": "Thu, 10 Dec 2026 09:14:15 GMT",
@@ -164,24 +179,9 @@
         "Steel"
       ],
       "value": null,
-      "severity": "medium",
-      "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation | Daily Sabah - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F0gG0AUFVX3lxTE5vYmx6NjY3ZG1ER25kYVZDT0JoeDk3NzdpQ3VTMlRvNjdhWXAxLWRLZTBaY1JuQmlWTHA5QnpzMkxZcFN6SnFwMklRSDlxWXVueEUtRF8wdHg2clRnY2ZZVGpfZlNLdElPS0JzXzhhUkoxaDROWUNENFhTN015eERjTHdqYXR1a2IxQVNRcTl6T0VXaFhWcVF0VXIyVnlLbHhLUC1DWFJ1N3JrT2tGT3V1NXNYcg?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": "30 percent",
-      "severity": "medium",
-      "headline": "Turkey\u2019s minimum wage falls nearly 30 percent short of November hunger line - Turkish Minute",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPczdBaEd2TnNXejY4QllwUm5XWUhKaTFzNGp5dHhzR2sxTkw2LVRzWTNGdUNEOXotNTdjdEU2aWpzcUM1OVpFOTNKZlRudzcyMWNWLTdMQVhKNktrYWNCUWw3aGtVcXpUMnhTTkxpR21rdGotdnBtWTgtdm9sU0xoYmVtZk9rU3Bnc3owaWtkaWVMMHRvWEw5X3AxX1RlNWtWWHN6T3psWkt4TnBOR2xkTGxn0gG8AUFVX3lxTFB5UzdDV0NUUWMtUDhjblpXR3ViYUQ0VFhaRkVCakVRRnE1MlpSYUw1TXdVaUhxTklzOTFVT2RiaVhoekFvQWdrUWZoUE1YYjF5SmxEUnM4WTBPSFVxeWluOEJSUElyenZzVnp5NFFUUUNvcHJZT2NySURZV01wQW9kdDFMaE1neUdiZzFaQUt5RFVEZ3c0WVpueV9xT3JianJNZ05TNV9HVWQzWlZaRllyRmlZTlhuUFhMalJm?oc=5",
+      "severity": "low",
+      "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1Ug?oc=5",
       "published": "Mon, 30 Nov 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
@@ -249,17 +249,17 @@
   ],
   "by_material": {
     "PP": {
-      "risk_factor": "Red Sea shipping disruption",
-      "value": "$10,000",
+      "risk_factor": "Geopolitical supply disruption",
+      "value": null,
       "severity": "high",
-      "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
+      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
-      "risk_factor": "Red Sea shipping disruption",
-      "value": "$10,000",
+      "risk_factor": "Geopolitical supply disruption",
+      "value": null,
       "severity": "high",
-      "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
+      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
       "method": "deepseek-v4-flash"
     },
     "Steel": {
