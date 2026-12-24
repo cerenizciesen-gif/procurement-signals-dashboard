@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T11:58:32+00:00",
+  "generated_at": "2026-12-24T12:05:58+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.467,
-      "rate_date": "2026-12-22",
-      "reference_rate": 50.6026,
-      "reference_date": "2026-11-23",
-      "change_pct": 1.71,
+      "rate": 51.4918,
+      "rate_date": "2026-12-23",
+      "reference_rate": 50.6286,
+      "reference_date": "2026-11-24",
+      "change_pct": 1.7,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -27,6 +27,20 @@
     }
   },
   "findings": [
+    {
+      "risk_factor": "Red Sea shipping disruption",
+      "materials": [
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "Global Container Freight Rates Rise for Fourth Consecutive Week - \uc870\uc120\uc77c\ubcf4",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVgyME9YY005UUVvMTNmVm0ybnJ3TXVoMGRnZFJnMExfaUVjWS1NZTBFYW5VRjh1MEdMR3JmYXZnM1A0VGt3TFZaeHppcW5UbFB4Y2l0dzllWnJrV3RHaUtkOWswMmRxUWZSYjVsRDFaZlBpU2xzMjNkY2NJVGZHWjZKU0VKRjJa?oc=5",
+      "published": "Thu, 24 Dec 2026 06:24:47 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
     {
       "risk_factor": "Red Sea shipping disruption",
       "materials": [
@@ -62,7 +76,7 @@
         "PP"
       ],
       "value": null,
-      "severity": "low",
+      "severity": "medium",
       "headline": "Why container rates are climbing despite cooling demand - FreightWaves",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2hja1JPTF9ULU5jdUtib0pSTTZidi1PYkJsbFBMU2tLekc1RHlnQ3FvVmRuTTF3YUNRdGZ3b2lBcDYxaG9aajFiYjV5SFItNkhUSVQxTkJfaXdOMDhsMjgyUU1LRXo0am9WenVPS0tqakJEWk5EX0RnUmNiMncyeGswRmNBZTc5UF9adEY3cW9hcW8?oc=5",
       "published": "Thu, 29 Oct 2026 07:00:00 GMT",
@@ -76,7 +90,7 @@
         "PP"
       ],
       "value": "50%",
-      "severity": "low",
+      "severity": "medium",
       "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnJaNHhNS29TelgtYy1fSWF6cVY2cUpnakJTTnIyTjNRaEFCQjNPa1JVSUdtODB5ejF1UnZWWVRHZkd1cGdZOVVOcHJFd0JITkhNb1lJTzBzVEJFYnM3RmxRUmhGNHRCZUxVN3FDd3UzQ0FtQW1acjhQN1BqNU95cUpPcmkxMHRVUWFNLV9xNGJWdGt2Y3hGaWZNdHRQRUs3RE9icw?oc=5",
       "published": "Tue, 17 Nov 2026 08:00:00 GMT",
@@ -98,16 +112,17 @@
       "method": "deepseek-v4-flash"
     },
     {
-      "risk_factor": "Red Sea shipping disruption",
+      "risk_factor": "Turkey minimum wage increase",
       "materials": [
+        "PP",
         "PA6",
-        "PP"
+        "Steel"
       ],
       "value": null,
       "severity": "medium",
-      "headline": "News Shippers stressing over risks from Suez Canal and Red Sea transits - The Loadstar",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjQ4azJ2UWFoRWpuYVR4X1RKdHAwVkF1azZHX3IzYXNYSXBRbURiWjdkSzl2SEpHdzJIU2ZwVkJPSGFoZHlpclhGVE9FcGRxeWFpTU9hbGl1NktDcHFSU0l6Z09FOUZXTlpVaWZKdFBSazA4LUk5X0pjSmNPQ0hLQzE0dUtkSmpHOW5TRlFTdm9Nd0ZESnc?oc=5",
-      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JMTkwMmVVLW41R28wMGN4aWZxMDdBVGxHbzd3NzVlMlRnY3VnbDVjYzVVT09zVW5CaWdfbTU2N1pZUF9NYjNkcS13MTVsQU9h0gHGAUFVX3lxTE9fNzRoTjdqdlpnemFUX0w5X0NzMThJalE0NmJaUXdhN0otWW1FdjBuMF96ck9FZGQ0cUFaVHZQRkhBSTd1SnkzRnMtTWFrT0djR3hvRUZiQ2x5clNOUmptQ2ZvWVVtMWc3MEZRYkhaYnB6Wkw5QXF5WVlkV2dtZXJPNFM3dzJXeThabE9aSUM0cjlqWEtBaVhvQ2l2c05sWEdURWdsNnQ2VzNkM3VjWVkzZTRucTZ0VXh3T1JDeUFWcGVyOC1yZw?oc=5",
+      "published": "Wed, 23 Dec 2026 14:11:54 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -118,11 +133,11 @@
         "PA6",
         "Steel"
       ],
-      "value": "30%",
+      "value": null,
       "severity": "medium",
-      "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWExmejNjWE82N1VnLWkzdnVBSnFVWlJyLU5SS28tNk5DSFp2TXFIQzhzdjUzRHY5MmRlUHZGVE9kZ3FZLTdzSkNWVFNYQWVISklVbkN4THc1cnJlSWtHTzlkalBwU0RyR3VVcGpldldXYWt1bjBpWFhxUmtoR3hTRFAyNmJ2V1lIdVRvUEx1NDcwU242d3cxakcxU1JkTUwtRmI0?oc=5",
-      "published": "Tue, 22 Dec 2026 17:47:13 GMT",
+      "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
+      "published": "Thu, 24 Dec 2026 05:07:45 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -164,7 +179,7 @@
         "Steel"
       ],
       "value": "TL 46,000",
-      "severity": "low",
+      "severity": "medium",
       "headline": "T\u00fcrkiye's 6.9 Million Minimum Wage Earners Await 2027 Raise as T\u00fcrk-\u0130\u015f Demands TL 46,000 (About $900) - Metaintro",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkJseEJnc3Y4bEpzMHFzSGdjNDRQanNZZEd2Zl9aQkN3cnBrbUpLaDM2TlhJZXVNYWpfa2NPU0JaMG1ydGZpV2dQd1RQSnJLaDg4NG5laHJVQ1JUcDgtOFVHN1pXQi1QVWxIa1dabi13SWJsTU9kekNEanhva0MxUjNoVU1rMTJackpHWWR6V3U?oc=5",
       "published": "Thu, 10 Dec 2026 09:14:15 GMT",
@@ -178,41 +193,11 @@
         "PA6",
         "Steel"
       ],
-      "value": null,
-      "severity": "low",
-      "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1Ug?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "low",
-      "headline": "T\u00fcrkiye kicks off minimum wage debate as main scenarios unfold - T\u00fcrkiye Today",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWlhQeGtQRHNzanB0RFVXNXlQQ2dkWDZoNXVpdEFjVGxjcm1CaHQyOGIwLWgySVlsNEdIQldnODJmczQ5QXFDdy0xcnBTdmZwVV9kczM1MGVfNl93cWRGMk1ZLVJfNWhZb09OWFZOV2tFRHRtMFAtRGJ5Tk16ZkZfNzhja0cxb0R2WTZZQXBPSkRXcDFtVDBVSjRJMC1MeFJ4QzBwRkpyVDd3WnhG?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Geopolitical supply disruption",
-      "materials": [
-        "Steel",
-        "PA6",
-        "PP"
-      ],
-      "value": null,
+      "value": "30.1%",
       "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHAyS2dPMm9PMWdudW5FSUw2Mk5OQllpU2xkTEMxb0R3T015Vk9fMXY0cEFobGR0UnZPRldYSzg2WS1UbURHUlQ5RUxsNGNRTk1KQVliYWZmc3VnYjJqY3ZIaTRzc0lIYXo2SXFHakY4UmJEaEtMb1JuWUxBSERTd0J4NFltdVBEVEY0eTBZclYzeTdnZjdN?oc=5",
-      "published": "Tue, 17 Mar 2026 07:00:00 GMT",
+      "headline": "Turkey raises minimum wage by 30.1% as its role in wage-setting wanes - Bianet",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEw5TE5pYkpVLU5nbnBVQXRxblA1WmpucDlhTTc0eFFRelBqZWR4ZF9vd3Z2S2ZXV0RqMlJ3WTF6ekVWUjUweVhUd3JyblJrSk5pUkFmcFhRZFNQWE5XdUI0Q3F2MklVV2FRc2ZLTUxvRlNXTjJOcEVLTm9oeXY1WHZXU0dQbFNzdlZmUFloQjBpT0ZhdXRHMXlJVzNCSExPQ2c?oc=5",
+      "published": "Wed, 23 Dec 2026 08:42:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -239,34 +224,64 @@
         "PP"
       ],
       "value": null,
+      "severity": "high",
+      "headline": "Middle East conflict drives plastics resin costs - PlasticsToday",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3lNZ25oQ1NWUlBGY3VnakFYUDF2aGdzWnFBUFlIUXBySGdqSGVWZU9KTWM3V1ZLVjNkTTJGLVMtZzNzdGFGbS1VOWlGZUFfSnU3Qnh2eVpwNE9zbzBZNkluUzh6T0Zja3l2N19SSnZrck9aVnFlbUdYdHFtRzBMLUt0ckdMM2hwbktQTGRwMTN3N2JwV1dlXzdtTzg3VGEy?oc=5",
+      "published": "Wed, 25 Mar 2026 07:00:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
       "severity": "medium",
-      "headline": "How Russia's 3-Month Chemical Export Ban Reveals a Supply Crisis With Military Stakes - UNITED24 Media",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlduWUhfNGR4TGc4QWU2eWVKVkpPbjZOS3dEam5hdjBCT0h6MDlWeV9UckhSQWk3QlNJVHNiMFhfb21weUpNLXlHbjlNYjFkbFUwUW1BTUNEODRTYXdSMjV5Q1hWemxENmx1TVdWTmF4TGs0amFlUnh3bXo0alFNeTBwUlhMX1BkcW5PTU16cnZBVWVDN0w0R1dkUUFCak9rMVVnUUFzZktSY19LTU0yTGtZbkIwajZUTXZBUFJ3OA?oc=5",
-      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "headline": "April 2026: Volume Resin Prices Mostly Up; Uncertainty Looms - Plastics Technology",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR01DSjZiNmpscGx4clYxU3BuSkhGWDI3eG0xQ0UwM0dOemRpd3JGSVl3TV9xcHhELWNGdUx0LXpZQUZmcmNKU3RKY3ZyaHdCM0pxU3ZLTzJwa0xkaEpwc25yam5ZaW9QQjNwU0F6TVlQNndkdGpBQTBZOGFMOHFzTjFtb2pka3hQWG5iYVgxRzJna0pQR1Z3?oc=5",
+      "published": "Fri, 27 Mar 2026 07:00:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "high",
+      "headline": "INSIGHT: US chemical price hikes ramp up on Middle East crisis, stock prices surge - ICIS",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeHAtZWk4OFlfcV91Q2xMN1Vrby1CQU1LbGk3U3N6Q2pOeGU2NFE3LTR3NWVmVW9wY1dSdHV2TlhvZm1ueF9kUnZSdUNKdTNlUXg4c2NCWkhuS2pYVlUxQ3B1UjVBSWJJTno3cWpRVnJ0OTJWU1hqQnRCN0Fkc2t6ZUxxOVJVb2VTb3lMTnYtMU93RFVycUprMk5tRXdxTGo3MEE4VXB4YzltMmdacEVvYUJ4VVBzcDc4Q1hRQlh4VHdzcUI2RVJOenM2RHp2d1JUNmNqM1NscFF0a21R?oc=5",
+      "published": "Fri, 13 Mar 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     }
   ],
   "by_material": {
     "PP": {
-      "risk_factor": "Geopolitical supply disruption",
-      "value": null,
+      "risk_factor": "Turkey minimum wage increase",
+      "value": "30.1%",
       "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+      "headline": "Turkey raises minimum wage by 30.1% as its role in wage-setting wanes - Bianet",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
-      "risk_factor": "Geopolitical supply disruption",
-      "value": null,
+      "risk_factor": "Turkey minimum wage increase",
+      "value": "30.1%",
       "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+      "headline": "Turkey raises minimum wage by 30.1% as its role in wage-setting wanes - Bianet",
       "method": "deepseek-v4-flash"
     },
     "Steel": {
-      "risk_factor": "Geopolitical supply disruption",
-      "value": null,
+      "risk_factor": "Turkey minimum wage increase",
+      "value": "30.1%",
       "severity": "high",
-      "headline": "Iran War Creates a Dire Strait for Resin Markets - PlasticsToday",
+      "headline": "Turkey raises minimum wage by 30.1% as its role in wage-setting wanes - Bianet",
       "method": "deepseek-v4-flash"
     }
   }
