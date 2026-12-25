@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24T12:05:58+00:00",
+  "generated_at": "2026-12-25T11:55:15+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.4918,
-      "rate_date": "2026-12-23",
-      "reference_rate": 50.6286,
-      "reference_date": "2026-11-24",
+      "rate": 51.5072,
+      "rate_date": "2026-12-24",
+      "reference_rate": 50.6441,
+      "reference_date": "2026-11-25",
       "change_pct": 1.7,
       "lookback_days": 30,
       "is_risk": false
@@ -35,51 +35,9 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Global Container Freight Rates Rise for Fourth Consecutive Week - \uc870\uc120\uc77c\ubcf4",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVgyME9YY005UUVvMTNmVm0ybnJ3TXVoMGRnZFJnMExfaUVjWS1NZTBFYW5VRjh1MEdMR3JmYXZnM1A0VGt3TFZaeHppcW5UbFB4Y2l0dzllWnJrV3RHaUtkOWswMmRxUWZSYjVsRDFaZlBpU2xzMjNkY2NJVGZHWjZKU0VKRjJa?oc=5",
-      "published": "Thu, 24 Dec 2026 06:24:47 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": "30%",
-      "severity": "medium",
-      "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
-      "published": "Thu, 05 Nov 2026 12:25:01 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "medium",
       "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
       "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "Why container rates are climbing despite cooling demand - FreightWaves",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2hja1JPTF9ULU5jdUtib0pSTTZidi1PYkJsbFBMU2tLekc1RHlnQ3FvVmRuTTF3YUNRdGZ3b2lBcDYxaG9aajFiYjV5SFItNkhUSVQxTkJfaXdOMDhsMjgyUU1LRXo0am9WenVPS0tqakJEWk5EX0RnUmNiMncyeGswRmNBZTc5UF9adEY3cW9hcW8?oc=5",
-      "published": "Thu, 29 Oct 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -94,20 +52,6 @@
       "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnJaNHhNS29TelgtYy1fSWF6cVY2cUpnakJTTnIyTjNRaEFCQjNPa1JVSUdtODB5ejF1UnZWWVRHZkd1cGdZOVVOcHJFd0JITkhNb1lJTzBzVEJFYnM3RmxRUmhGNHRCZUxVN3FDd3UzQ0FtQW1acjhQN1BqNU95cUpPcmkxMHRVUWFNLV9xNGJWdGt2Y3hGaWZNdHRQRUs3RE9icw?oc=5",
       "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": "30%",
-      "severity": "medium",
-      "headline": "Xeneta forecasts 30% decline in ocean freight spot rates in 2027 - safety4sea",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQzFvVnplWTloWUVGRGdSQXN0RVdtLXp2OWtWYVA4OFl6Zk53WUlva3h0NnkzUmdTZWFaUk1mSlBWMG4tVjIxRXVoUWpFZEpaODRVYW4yNzQ2dDBqX1VGeFNtaTMwQ1VNNnpRTFhpWFZVaUQ2ZU9pUnh3MWdqeVlBbU9WWW5TcFo4V1FuM0xDWGk?oc=5",
-      "published": "Fri, 06 Nov 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -135,9 +79,9 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
-      "published": "Thu, 24 Dec 2026 05:07:45 GMT",
+      "headline": "Minimum wage officially announced in T\u00fcrkiye: Will Cyprus face a new wave of price increases? - Bug\u00fcn K\u0131br\u0131s",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVdqN3BtS2QwcC1lODFiby1vdnRFN2kzZEFJVnBaOHdYMVZMMkYxOTU3MExvS2ljLU5NRXU5T09wQUVGNWpiWVVYZ3FQcURZa1NIdy15eHgtYkdHaUQtbUNmek14YVE1RTZOYnE5NDZ0dWprR280VDhDOWhuMmZQa0lTWG5pdnVnV2F4U3FTbnctOFg0TUtnTFFSbw?oc=5",
+      "published": "Fri, 25 Dec 2026 05:40:24 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -164,40 +108,40 @@
         "Steel"
       ],
       "value": null,
+      "severity": "medium",
+      "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
+      "published": "Thu, 24 Dec 2026 05:07:45 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Turkey minimum wage increase",
+      "materials": [
+        "PP",
+        "PA6",
+        "Steel"
+      ],
+      "value": "30%",
+      "severity": "high",
+      "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWExmejNjWE82N1VnLWkzdnVBSnFVWlJyLU5SS28tNk5DSFp2TXFIQzhzdjUzRHY5MmRlUHZGVE9kZ3FZLTdzSkNWVFNYQWVISklVbkN4THc1cnJlSWtHTzlkalBwU0RyR3VVcGpldldXYWt1bjBpWFhxUmtoR3hTRFAyNmJ2V1lIdVRvUEx1NDcwU242d3cxakcxU1JkTUwtRmI0?oc=5",
+      "published": "Tue, 22 Dec 2026 17:47:13 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Turkey minimum wage increase",
+      "materials": [
+        "PP",
+        "PA6",
+        "Steel"
+      ],
+      "value": null,
       "severity": "low",
       "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": "TL 46,000",
-      "severity": "medium",
-      "headline": "T\u00fcrkiye's 6.9 Million Minimum Wage Earners Await 2027 Raise as T\u00fcrk-\u0130\u015f Demands TL 46,000 (About $900) - Metaintro",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkJseEJnc3Y4bEpzMHFzSGdjNDRQanNZZEd2Zl9aQkN3cnBrbUpLaDM2TlhJZXVNYWpfa2NPU0JaMG1ydGZpV2dQd1RQSnJLaDg4NG5laHJVQ1JUcDgtOFVHN1pXQi1QVWxIa1dabi13SWJsTU9kekNEanhva0MxUjNoVU1rMTJackpHWWR6V3U?oc=5",
-      "published": "Thu, 10 Dec 2026 09:14:15 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": "30.1%",
-      "severity": "high",
-      "headline": "Turkey raises minimum wage by 30.1% as its role in wage-setting wanes - Bianet",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEw5TE5pYkpVLU5nbnBVQXRxblA1WmpucDlhTTc0eFFRelBqZWR4ZF9vd3Z2S2ZXV0RqMlJ3WTF6ekVWUjUweVhUd3JyblJrSk5pUkFmcFhRZFNQWE5XdUI0Q3F2MklVV2FRc2ZLTUxvRlNXTjJOcEVLTm9oeXY1WHZXU0dQbFNzdlZmUFloQjBpT0ZhdXRHMXlJVzNCSExPQ2c?oc=5",
-      "published": "Wed, 23 Dec 2026 08:42:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -240,21 +184,6 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "April 2026: Volume Resin Prices Mostly Up; Uncertainty Looms - Plastics Technology",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR01DSjZiNmpscGx4clYxU3BuSkhGWDI3eG0xQ0UwM0dOemRpd3JGSVl3TV9xcHhELWNGdUx0LXpZQUZmcmNKU3RKY3ZyaHdCM0pxU3ZLTzJwa0xkaEpwc25yam5ZaW9QQjNwU0F6TVlQNndkdGpBQTBZOGFMOHFzTjFtb2pka3hQWG5iYVgxRzJna0pQR1Z3?oc=5",
-      "published": "Fri, 27 Mar 2026 07:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Geopolitical supply disruption",
-      "materials": [
-        "Steel",
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "high",
       "headline": "INSIGHT: US chemical price hikes ramp up on Middle East crisis, stock prices surge - ICIS",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeHAtZWk4OFlfcV91Q2xMN1Vrby1CQU1LbGk3U3N6Q2pOeGU2NFE3LTR3NWVmVW9wY1dSdHV2TlhvZm1ueF9kUnZSdUNKdTNlUXg4c2NCWkhuS2pYVlUxQ3B1UjVBSWJJTno3cWpRVnJ0OTJWU1hqQnRCN0Fkc2t6ZUxxOVJVb2VTb3lMTnYtMU93RFVycUprMk5tRXdxTGo3MEE4VXB4YzltMmdacEVvYUJ4VVBzcDc4Q1hRQlh4VHdzcUI2RVJOenM2RHp2d1JUNmNqM1NscFF0a21R?oc=5",
       "published": "Fri, 13 Mar 2026 07:00:00 GMT",
@@ -265,23 +194,23 @@
   "by_material": {
     "PP": {
       "risk_factor": "Turkey minimum wage increase",
-      "value": "30.1%",
+      "value": "30%",
       "severity": "high",
-      "headline": "Turkey raises minimum wage by 30.1% as its role in wage-setting wanes - Bianet",
+      "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
       "risk_factor": "Turkey minimum wage increase",
-      "value": "30.1%",
+      "value": "30%",
       "severity": "high",
-      "headline": "Turkey raises minimum wage by 30.1% as its role in wage-setting wanes - Bianet",
+      "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
       "method": "deepseek-v4-flash"
     },
     "Steel": {
       "risk_factor": "Turkey minimum wage increase",
-      "value": "30.1%",
+      "value": "30%",
       "severity": "high",
-      "headline": "Turkey raises minimum wage by 30.1% as its role in wage-setting wanes - Bianet",
+      "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
       "method": "deepseek-v4-flash"
     }
   }
