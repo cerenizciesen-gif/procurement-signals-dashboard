@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:55:18+00:00",
+  "generated_at": "2026-12-26T11:25:28+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,17 +67,17 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-25T11:55:15+00:00",
+    "generated_at": "2026-12-26T11:25:25+00:00",
     "classification_method": "deepseek-v4-flash",
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.5072,
-      "rate_date": "2026-12-24",
-      "reference_rate": 50.6441,
-      "reference_date": "2026-11-25",
-      "change_pct": 1.7,
+      "rate": 51.5492,
+      "rate_date": "2026-12-25",
+      "reference_rate": 50.6777,
+      "reference_date": "2026-11-26",
+      "change_pct": 1.72,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -91,9 +91,24 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTZuOWE1ZEFaUmlqQnc5YU1uUjk5WGllR0w1NzJfbkNWSnYwbDZWMGkwRzZtNVJlQlJiV2k5RnJGWjBSNy1XWWtwQXRBLTFZSVEzZXU5S2haOFdpaGswSkJiMi1xWnRSVjVnd2dwZVNNZ1Z0MUtLY0tfUFRBRkRmMV83V1J4YnhJZGFvYXR3?oc=5",
+        "published": "Fri, 25 Dec 2026 09:00:00 GMT",
+        "matched_on": null,
+        "method": "deepseek-v4-flash"
+      },
+      {
+        "risk_factor": "Geopolitical supply disruption",
+        "materials": [
+          "Steel",
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Strait Of Hormuz Crisis: Uneven Gains And Rising Costs For Global Shipping Companies - Forbes Middle East",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcVV4eWlFMWpVcGs5czBSVjNKVlV0WjJvTUdVTWtGUG5PVm1LdHNkeWxwX1FUUjNXWHpuVmxxQmh3ZlMya1ZQQS10S1U4MVNKTTh6UGtzc09jcjlJUEVvU1ZLN3lWMjZHTG8zN3ZvaUl5cXF3dnFXeUd0TUtkQjV1NXFISi1XeG4zaTBKSUlXNVMtOXYxX0MxNTFuXzcyTkFMcnF2Q2Q5TG1URmc3d0QtYUljWmlXY0MwdmJyb1dOQ1FQdlIweHp3V2U1ellORXhkSHBCNEZhNENyMDdEVlZtSXpCZktQc05ULTZzMnpGU2NBYVM4eDVmSDZUSXFkZw?oc=5",
+        "published": "Thu, 24 Dec 2026 13:04:33 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -119,25 +134,10 @@
           "Steel"
         ],
         "value": null,
-        "severity": "medium",
+        "severity": "low",
         "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JMTkwMmVVLW41R28wMGN4aWZxMDdBVGxHbzd3NzVlMlRnY3VnbDVjYzVVT09zVW5CaWdfbTU2N1pZUF9NYjNkcS13MTVsQU9h0gHGAUFVX3lxTE9fNzRoTjdqdlpnemFUX0w5X0NzMThJalE0NmJaUXdhN0otWW1FdjBuMF96ck9FZGQ0cUFaVHZQRkhBSTd1SnkzRnMtTWFrT0djR3hvRUZiQ2x5clNOUmptQ2ZvWVVtMWc3MEZRYkhaYnB6Wkw5QXF5WVlkV2dtZXJPNFM3dzJXeThabE9aSUM0cjlqWEtBaVhvQ2l2c05sWEdURWdsNnQ2VzNkM3VjWVkzZTRucTZ0VXh3T1JDeUFWcGVyOC1yZw?oc=5",
         "published": "Wed, 23 Dec 2026 14:11:54 GMT",
-        "matched_on": null,
-        "method": "deepseek-v4-flash"
-      },
-      {
-        "risk_factor": "Turkey minimum wage increase",
-        "materials": [
-          "PP",
-          "PA6",
-          "Steel"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Minimum wage officially announced in T\u00fcrkiye: Will Cyprus face a new wave of price increases? - Bug\u00fcn K\u0131br\u0131s",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVdqN3BtS2QwcC1lODFiby1vdnRFN2kzZEFJVnBaOHdYMVZMMkYxOTU3MExvS2ljLU5NRXU5T09wQUVGNWpiWVVYZ3FQcURZa1NIdy15eHgtYkdHaUQtbUNmek14YVE1RTZOYnE5NDZ0dWprR280VDhDOWhuMmZQa0lTWG5pdnVnV2F4U3FTbnctOFg0TUtnTFFSbw?oc=5",
-        "published": "Fri, 25 Dec 2026 05:40:24 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -164,7 +164,7 @@
           "Steel"
         ],
         "value": null,
-        "severity": "medium",
+        "severity": "low",
         "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
         "published": "Thu, 24 Dec 2026 05:07:45 GMT",
@@ -187,10 +187,10 @@
       "driver_value": "+15%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Turkey minimum wage increase",
-        "value": "30%",
+        "risk_factor": "Geopolitical supply disruption",
+        "value": null,
         "severity": "high",
-        "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
+        "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -234,7 +234,7 @@
         "monthly_volatility_pct": 1.44,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The macro risk is the 15% minimum wage increase in Turkey, which raises local conversion costs and means current PP price levels will not hold, with the price already up last month and averaging +1.18 percent per month over the last three months. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000. The buyer should therefore buy now and secure the current price of EUR 1.17 per kg for the 600 tons per year.",
+      "negotiation_argument": "The Turkey minimum wage increase of 15% raises local conversion costs, and with PP prices already up an average of 1.18 percent per month over the last three months, current price levels will not hold. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000, so the buyer should secure the 600 tons per year at today's EUR 1.17 per kg and conclude the purchase now.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -250,10 +250,10 @@
       "driver_value": "Freight costs +20%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Turkey minimum wage increase",
-        "value": "30%",
+        "risk_factor": "Geopolitical supply disruption",
+        "value": null,
         "severity": "high",
-        "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
+        "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -313,10 +313,10 @@
       "driver_value": "High severity",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Turkey minimum wage increase",
-        "value": "30%",
+        "risk_factor": "Geopolitical supply disruption",
+        "value": null,
         "severity": "high",
-        "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
+        "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
         "method": "deepseek-v4-flash"
       },
       "signal": "Delay",
@@ -360,7 +360,7 @@
         "monthly_volatility_pct": 0.79,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten steel availability and push cost higher, and although the price trend is up at an average of +1.05 percent per month over the last three months, market volatility is extreme and committing now risks buying at a peak. The buyer should therefore delay the commitment and hold the current price of EUR 785.0 per ton as the reference point in the supplier conversation, accepting that a six-month delay would cost about EUR 246,230 extra on the annual volume of EUR 3,925,000. The buyer should set this position in the next supplier meeting and review the decision within six months.",
+      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten availability and push steel cost higher, and the price trend is already up with an average monthly change of +1.05 percent over the last three months. Even so, market volatility is extreme, so committing now risks buying at a peak, and the buyer should hold the decision and delay the commitment by six months. Waiting carries a cost of about EUR 246,230 extra on the annual volume of EUR 3,925,000, which is the price of avoiding a peak purchase under this risk.",
       "argument_source": "deepseek-v4-flash"
     }
   ]
