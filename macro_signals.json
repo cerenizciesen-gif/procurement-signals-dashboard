@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:25:25+00:00",
+  "generated_at": "2026-12-27T11:35:01+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
@@ -8,9 +8,9 @@
       "pair": "USD/TRY",
       "rate": 51.5492,
       "rate_date": "2026-12-25",
-      "reference_rate": 50.6777,
-      "reference_date": "2026-11-26",
-      "change_pct": 1.72,
+      "reference_rate": 50.6955,
+      "reference_date": "2026-11-27",
+      "change_pct": 1.68,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -78,7 +78,7 @@
         "Steel"
       ],
       "value": null,
-      "severity": "low",
+      "severity": "medium",
       "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JMTkwMmVVLW41R28wMGN4aWZxMDdBVGxHbzd3NzVlMlRnY3VnbDVjYzVVT09zVW5CaWdfbTU2N1pZUF9NYjNkcS13MTVsQU9h0gHGAUFVX3lxTE9fNzRoTjdqdlpnemFUX0w5X0NzMThJalE0NmJaUXdhN0otWW1FdjBuMF96ck9FZGQ0cUFaVHZQRkhBSTd1SnkzRnMtTWFrT0djR3hvRUZiQ2x5clNOUmptQ2ZvWVVtMWc3MEZRYkhaYnB6Wkw5QXF5WVlkV2dtZXJPNFM3dzJXeThabE9aSUM0cjlqWEtBaVhvQ2l2c05sWEdURWdsNnQ2VzNkM3VjWVkzZTRucTZ0VXh3T1JDeUFWcGVyOC1yZw?oc=5",
       "published": "Wed, 23 Dec 2026 14:11:54 GMT",
@@ -108,25 +108,10 @@
         "Steel"
       ],
       "value": null,
-      "severity": "low",
+      "severity": "medium",
       "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
       "published": "Thu, 24 Dec 2026 05:07:45 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": "30%",
-      "severity": "medium",
-      "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWExmejNjWE82N1VnLWkzdnVBSnFVWlJyLU5SS28tNk5DSFp2TXFIQzhzdjUzRHY5MmRlUHZGVE9kZ3FZLTdzSkNWVFNYQWVISklVbkN4THc1cnJlSWtHTzlkalBwU0RyR3VVcGpldldXYWt1bjBpWFhxUmtoR3hTRFAyNmJ2V1lIdVRvUEx1NDcwU242d3cxakcxU1JkTUwtRmI0?oc=5",
-      "published": "Tue, 22 Dec 2026 17:47:13 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -153,10 +138,25 @@
         "Steel"
       ],
       "value": null,
-      "severity": "low",
+      "severity": "medium",
       "headline": "Minimum wage officially announced in T\u00fcrkiye: Will Cyprus face a new wave of price increases? - Bug\u00fcn K\u0131br\u0131s",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVdqN3BtS2QwcC1lODFiby1vdnRFN2kzZEFJVnBaOHdYMVZMMkYxOTU3MExvS2ljLU5NRXU5T09wQUVGNWpiWVVYZ3FQcURZa1NIdy15eHgtYkdHaUQtbUNmek14YVE1RTZOYnE5NDZ0dWprR280VDhDOWhuMmZQa0lTWG5pdnVnV2F4U3FTbnctOFg0TUtnTFFSbw?oc=5",
       "published": "Fri, 25 Dec 2026 05:40:24 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Turkey minimum wage increase",
+      "materials": [
+        "PP",
+        "PA6",
+        "Steel"
+      ],
+      "value": "TL 46,000",
+      "severity": "medium",
+      "headline": "T\u00fcrkiye's 6.9 Million Minimum Wage Earners Await 2027 Raise as T\u00fcrk-\u0130\u015f Demands TL 46,000 (About $900) - Metaintro",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkJseEJnc3Y4bEpzMHFzSGdjNDRQanNZZEd2Zl9aQkN3cnBrbUpLaDM2TlhJZXVNYWpfa2NPU0JaMG1ydGZpV2dQd1RQSnJLaDg4NG5laHJVQ1JUcDgtOFVHN1pXQi1QVWxIa1dabi13SWJsTU9kekNEanhva0MxUjNoVU1rMTJackpHWWR6V3U?oc=5",
+      "published": "Thu, 10 Dec 2026 09:14:15 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -187,21 +187,6 @@
       "headline": "Middle East conflict drives plastics resin costs - PlasticsToday",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3lNZ25oQ1NWUlBGY3VnakFYUDF2aGdzWnFBUFlIUXBySGdqSGVWZU9KTWM3V1ZLVjNkTTJGLVMtZzNzdGFGbS1VOWlGZUFfSnU3Qnh2eVpwNE9zbzBZNkluUzh6T0Zja3l2N19SSnZrck9aVnFlbUdYdHFtRzBMLUt0ckdMM2hwbktQTGRwMTN3N2JwV1dlXzdtTzg3VGEy?oc=5",
       "published": "Wed, 25 Mar 2026 07:00:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Geopolitical supply disruption",
-      "materials": [
-        "Steel",
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "INSIGHT: US chemical price hikes ramp up on Middle East crisis, stock prices surge - ICIS",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeHAtZWk4OFlfcV91Q2xMN1Vrby1CQU1LbGk3U3N6Q2pOeGU2NFE3LTR3NWVmVW9wY1dSdHV2TlhvZm1ueF9kUnZSdUNKdTNlUXg4c2NCWkhuS2pYVlUxQ3B1UjVBSWJJTno3cWpRVnJ0OTJWU1hqQnRCN0Fkc2t6ZUxxOVJVb2VTb3lMTnYtMU93RFVycUprMk5tRXdxTGo3MEE4VXB4YzltMmdacEVvYUJ4VVBzcDc4Q1hRQlh4VHdzcUI2RVJOenM2RHp2d1JUNmNqM1NscFF0a21R?oc=5",
-      "published": "Fri, 13 Mar 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     }
