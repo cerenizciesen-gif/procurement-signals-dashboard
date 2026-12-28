@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T11:35:01+00:00",
+  "generated_at": "2026-12-28T13:52:50+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.5492,
-      "rate_date": "2026-12-25",
+      "rate": 51.6504,
+      "rate_date": "2026-12-28",
       "reference_rate": 50.6955,
       "reference_date": "2026-11-27",
-      "change_pct": 1.68,
+      "change_pct": 1.88,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -152,11 +152,11 @@
         "PA6",
         "Steel"
       ],
-      "value": "TL 46,000",
-      "severity": "medium",
-      "headline": "T\u00fcrkiye's 6.9 Million Minimum Wage Earners Await 2027 Raise as T\u00fcrk-\u0130\u015f Demands TL 46,000 (About $900) - Metaintro",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkJseEJnc3Y4bEpzMHFzSGdjNDRQanNZZEd2Zl9aQkN3cnBrbUpLaDM2TlhJZXVNYWpfa2NPU0JaMG1ydGZpV2dQd1RQSnJLaDg4NG5laHJVQ1JUcDgtOFVHN1pXQi1QVWxIa1dabi13SWJsTU9kekNEanhva0MxUjNoVU1rMTJackpHWWR6V3U?oc=5",
-      "published": "Thu, 10 Dec 2026 09:14:15 GMT",
+      "value": null,
+      "severity": "low",
+      "headline": "T\u00fcrkiye kicks off minimum wage debate as main scenarios unfold - T\u00fcrkiye Today",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWlhQeGtQRHNzanB0RFVXNXlQQ2dkWDZoNXVpdEFjVGxjcm1CaHQyOGIwLWgySVlsNEdIQldnODJmczQ5QXFDdy0xcnBTdmZwVV9kczM1MGVfNl93cWRGMk1ZLVJfNWhZb09OWFZOV2tFRHRtMFAtRGJ5Tk16ZkZfNzhja0cxb0R2WTZZQXBPSkRXcDFtVDBVSjRJMC1MeFJ4QzBwRkpyVDd3WnhG?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -168,9 +168,9 @@
         "PP"
       ],
       "value": null,
-      "severity": "high",
-      "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXVIcS02R0lVNkJzM2NVLUdtdVhPb1lpVURjYWZZaTVFRnVsWUUxWElMZHRsQ3M0bU9RdHdfekhVUWYyQThLVEd2bEJ1cTd4V1drak9ZVmN3NzVqaVY4QUJQY2tqLWdaWEhURThyQTJ4TEFMS1BicHY4aEhUOV9Hd2ZxekhQa1BkUDk2NE9wNUkwcUE?oc=5",
+      "severity": "medium",
+      "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGY4QmpNU3c3T1NRb2k2LVo1LWZqOXhObklSMEs5SEJGRHFWSlk5NFVnTFpQSElPcXBYUTc4YTYxbnpXSW1zWERac2JleUYzV244WWZJMEdIYnptSGlyenU4U1h3QUhZVi1zRG1DWVp2dDRUb1NxX3FsZ2N2ZnhpZUdvblpVWnJMYkpXODhBZXpxOFVLcUlLZk9LTmJ4R0M3TXM3TGl0Y2o4WklLNTd0eEJ3MFZ3R1RjRkE?oc=5",
       "published": "Tue, 21 Apr 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
@@ -189,28 +189,58 @@
       "published": "Wed, 25 Mar 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "INSIGHT: US chemical price hikes ramp up on Middle East crisis, stock prices surge - ICIS",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeHAtZWk4OFlfcV91Q2xMN1Vrby1CQU1LbGk3U3N6Q2pOeGU2NFE3LTR3NWVmVW9wY1dSdHV2TlhvZm1ueF9kUnZSdUNKdTNlUXg4c2NCWkhuS2pYVlUxQ3B1UjVBSWJJTno3cWpRVnJ0OTJWU1hqQnRCN0Fkc2t6ZUxxOVJVb2VTb3lMTnYtMU93RFVycUprMk5tRXdxTGo3MEE4VXB4YzltMmdacEVvYUJ4VVBzcDc4Q1hRQlh4VHdzcUI2RVJOenM2RHp2d1JUNmNqM1NscFF0a21R?oc=5",
+      "published": "Fri, 13 Mar 2026 07:00:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "low",
+      "headline": "Beijing Weighs Full Rare Earths Export Ban in Retaliation Against Chip Act, Putting Global Semiconductor Supply Chain on Alert - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4RXQ2dzJ3T2Z4WXhhV0ZoSk1UWVQzUmZ3TTVIeEE2Y3c1cl9SelFnenVhdDllTDJSTl9qSGRuSjAxWnRVRFhqLTItTWQ0RXRIQmxjemlWZ3ZFVUVrMGtuZ25kcF93RTFvaVhhaHZLSlVoa042VVE?oc=5",
+      "published": "Wed, 23 Dec 2026 14:25:00 GMT",
+      "matched_on": null,
+      "method": "deepseek-v4-flash"
     }
   ],
   "by_material": {
     "PP": {
-      "risk_factor": "Geopolitical supply disruption",
+      "risk_factor": "Red Sea shipping disruption",
       "value": null,
-      "severity": "high",
-      "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
+      "severity": "medium",
+      "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
-      "risk_factor": "Geopolitical supply disruption",
+      "risk_factor": "Red Sea shipping disruption",
       "value": null,
-      "severity": "high",
-      "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
+      "severity": "medium",
+      "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
       "method": "deepseek-v4-flash"
     },
     "Steel": {
       "risk_factor": "Geopolitical supply disruption",
       "value": null,
-      "severity": "high",
-      "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
+      "severity": "medium",
+      "headline": "Strait Of Hormuz Crisis: Uneven Gains And Rising Costs For Global Shipping Companies - Forbes Middle East",
       "method": "deepseek-v4-flash"
     }
   }

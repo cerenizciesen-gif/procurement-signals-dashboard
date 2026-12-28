@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:35:04+00:00",
+  "generated_at": "2026-12-28T13:52:54+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,17 +67,17 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-27T11:35:01+00:00",
+    "generated_at": "2026-12-28T13:52:50+00:00",
     "classification_method": "deepseek-v4-flash",
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.5492,
-      "rate_date": "2026-12-25",
+      "rate": 51.6504,
+      "rate_date": "2026-12-28",
       "reference_rate": 50.6955,
       "reference_date": "2026-11-27",
-      "change_pct": 1.68,
+      "change_pct": 1.88,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -187,10 +187,10 @@
       "driver_value": "+15%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Geopolitical supply disruption",
+        "risk_factor": "Red Sea shipping disruption",
         "value": null,
-        "severity": "high",
-        "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
+        "severity": "medium",
+        "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -234,7 +234,7 @@
         "monthly_volatility_pct": 1.44,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The macro risk is the 15 percent minimum wage increase in Turkey, which raises local conversion costs and means current PP price levels will not hold, with the price already up last month and averaging +1.18 percent per month over the last three months. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of 600 tons at EUR 1.17 per kg. The buyer should therefore buy now and secure the current price level before the wage-driven increase is passed through.",
+      "negotiation_argument": "The Turkey minimum wage increase of 15% raises local conversion costs, and with PP prices already up an average of 1.18 percent per month over the last three months, the current price of EUR 1.17 per kg will not hold. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of 600 tons. The buyer should secure the volume now, at the current price level, rather than accept that exposure.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -250,10 +250,10 @@
       "driver_value": "Freight costs +20%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Geopolitical supply disruption",
+        "risk_factor": "Red Sea shipping disruption",
         "value": null,
-        "severity": "high",
-        "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
+        "severity": "medium",
+        "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -297,7 +297,7 @@
         "monthly_volatility_pct": 0.77,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The recent downward price trend of -0.86 percent per month may suggest waiting, but Red Sea shipping disruption has pushed freight costs up by 20 percent, and these costs will feed into local list prices with a delay, so the current price of EUR 2.64 per kg will not hold. Although delaying six months could save about EUR 178,061 on the annual volume, that saving depends on prices continuing to fall and does not account for the freight-driven increase that is already in the pipeline. The buyer should therefore secure the 1,300 tons of annual PA6 volume now, before the freight cost increase is reflected in local list prices.",
+      "negotiation_argument": "The Red Sea shipping disruption is pushing freight costs up by 20 percent, and that increase will feed into local PA6 list prices with a delay, so the recent downward trend of -0.86 percent per month should not be read as a reason to wait. Although delaying the decision by six months would save about EUR 178,061 on the annual volume, that saving rests on the current falling trend continuing and does not account for the freight-driven increase that is already in the pipeline. The buyer should therefore secure the 1,300 tons of annual PA6 volume now, at the current price of EUR 2.64 per kg, before the freight effect reaches local list prices.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -315,8 +315,8 @@
       "detected_risk": {
         "risk_factor": "Geopolitical supply disruption",
         "value": null,
-        "severity": "high",
-        "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
+        "severity": "medium",
+        "headline": "Strait Of Hormuz Crisis: Uneven Gains And Rising Costs For Global Shipping Companies - Forbes Middle East",
         "method": "deepseek-v4-flash"
       },
       "signal": "Delay",
@@ -360,7 +360,7 @@
         "monthly_volatility_pct": 0.79,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten steel availability and push cost higher, and while the rising trend of +1.05 percent average monthly change over the last three months argues for acting now, market volatility is extreme and committing at today's EUR 785.0 per ton risks buying at a peak. The buyer should therefore delay the commitment and hold the current price as the reference point in the supplier conversation, accepting that a six-month delay would cost about EUR 246,230 extra on the annual volume as the price of avoiding a peak purchase.",
+      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten steel availability and push cost higher, and while the rising trend of +1.05 percent average monthly change over the last three months argues against waiting, market volatility is extreme and committing now risks buying at a peak. The buyer should therefore delay the commitment and hold the current position in the supplier conversation, accepting that a six-month delay would cost about EUR 246,230 extra on the annual volume of EUR 3,925,000.",
       "argument_source": "deepseek-v4-flash"
     }
   ]
