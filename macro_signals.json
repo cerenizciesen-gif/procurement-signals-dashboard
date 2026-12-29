@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T13:52:50+00:00",
+  "generated_at": "2026-12-29T13:17:02+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.6504,
-      "rate_date": "2026-12-28",
+      "rate": 51.6761,
+      "rate_date": "2026-12-29",
       "reference_rate": 50.6955,
       "reference_date": "2026-11-27",
-      "change_pct": 1.88,
+      "change_pct": 1.93,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -34,7 +34,7 @@
         "PP"
       ],
       "value": null,
-      "severity": "medium",
+      "severity": "low",
       "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTZuOWE1ZEFaUmlqQnc5YU1uUjk5WGllR0w1NzJfbkNWSnYwbDZWMGkwRzZtNVJlQlJiV2k5RnJGWjBSNy1XWWtwQXRBLTFZSVEzZXU5S2haOFdpaGswSkJiMi1xWnRSVjVnd2dwZVNNZ1Z0MUtLY0tfUFRBRkRmMV83V1J4YnhJZGFvYXR3?oc=5",
       "published": "Fri, 25 Dec 2026 09:00:00 GMT",
@@ -42,17 +42,16 @@
       "method": "deepseek-v4-flash"
     },
     {
-      "risk_factor": "Geopolitical supply disruption",
+      "risk_factor": "Red Sea shipping disruption",
       "materials": [
-        "Steel",
         "PA6",
         "PP"
       ],
-      "value": null,
-      "severity": "medium",
-      "headline": "Strait Of Hormuz Crisis: Uneven Gains And Rising Costs For Global Shipping Companies - Forbes Middle East",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcVV4eWlFMWpVcGs5czBSVjNKVlV0WjJvTUdVTWtGUG5PVm1LdHNkeWxwX1FUUjNXWHpuVmxxQmh3ZlMya1ZQQS10S1U4MVNKTTh6UGtzc09jcjlJUEVvU1ZLN3lWMjZHTG8zN3ZvaUl5cXF3dnFXeUd0TUtkQjV1NXFISi1XeG4zaTBKSUlXNVMtOXYxX0MxNTFuXzcyTkFMcnF2Q2Q5TG1URmc3d0QtYUljWmlXY0MwdmJyb1dOQ1FQdlIweHp3V2U1ellORXhkSHBCNEZhNENyMDdEVlZtSXpCZktQc05ULTZzMnpGU2NBYVM4eDVmSDZUSXFkZw?oc=5",
-      "published": "Thu, 24 Dec 2026 13:04:33 GMT",
+      "value": "30%",
+      "severity": "low",
+      "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
+      "published": "Thu, 05 Nov 2026 12:25:01 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -108,10 +107,10 @@
         "Steel"
       ],
       "value": null,
-      "severity": "medium",
-      "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
-      "published": "Thu, 24 Dec 2026 05:07:45 GMT",
+      "severity": "low",
+      "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -123,10 +122,10 @@
         "Steel"
       ],
       "value": null,
-      "severity": "low",
-      "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "severity": "medium",
+      "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
+      "published": "Thu, 24 Dec 2026 05:07:45 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -204,43 +203,28 @@
       "published": "Fri, 13 Mar 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
-    },
-    {
-      "risk_factor": "Geopolitical supply disruption",
-      "materials": [
-        "Steel",
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "low",
-      "headline": "Beijing Weighs Full Rare Earths Export Ban in Retaliation Against Chip Act, Putting Global Semiconductor Supply Chain on Alert - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4RXQ2dzJ3T2Z4WXhhV0ZoSk1UWVQzUmZ3TTVIeEE2Y3c1cl9SelFnenVhdDllTDJSTl9qSGRuSjAxWnRVRFhqLTItTWQ0RXRIQmxjemlWZ3ZFVUVrMGtuZ25kcF93RTFvaVhhaHZLSlVoa042VVE?oc=5",
-      "published": "Wed, 23 Dec 2026 14:25:00 GMT",
-      "matched_on": null,
-      "method": "deepseek-v4-flash"
     }
   ],
   "by_material": {
     "PP": {
       "risk_factor": "Red Sea shipping disruption",
-      "value": null,
+      "value": "50%",
       "severity": "medium",
-      "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
+      "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - Yahoo Finance",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
       "risk_factor": "Red Sea shipping disruption",
-      "value": null,
+      "value": "50%",
       "severity": "medium",
-      "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
+      "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - Yahoo Finance",
       "method": "deepseek-v4-flash"
     },
     "Steel": {
-      "risk_factor": "Geopolitical supply disruption",
+      "risk_factor": "Turkey minimum wage increase",
       "value": null,
       "severity": "medium",
-      "headline": "Strait Of Hormuz Crisis: Uneven Gains And Rising Costs For Global Shipping Companies - Forbes Middle East",
+      "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
       "method": "deepseek-v4-flash"
     }
   }
