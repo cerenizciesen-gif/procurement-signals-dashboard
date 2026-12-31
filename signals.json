@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:31:40+00:00",
+  "generated_at": "2026-12-31T12:51:45+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,21 +67,21 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-30T12:31:35+00:00",
+    "generated_at": "2026-12-31T12:51:42+00:00",
     "classification_method": "deepseek-v4-flash",
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.701,
-      "rate_date": "2026-12-30",
-      "reference_rate": 50.8109,
-      "reference_date": "2026-11-30",
-      "change_pct": 1.75,
+      "rate": 51.6922,
+      "rate_date": "2026-12-31",
+      "reference_rate": 50.838,
+      "reference_date": "2026-12-01",
+      "change_pct": 1.68,
       "lookback_days": 30,
       "is_risk": false
     },
-    "headlines_screened": 18,
+    "headlines_screened": 24,
     "findings": [
       {
         "risk_factor": "Red Sea shipping disruption",
@@ -90,7 +90,7 @@
           "PP"
         ],
         "value": null,
-        "severity": "medium",
+        "severity": "low",
         "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTZuOWE1ZEFaUmlqQnc5YU1uUjk5WGllR0w1NzJfbkNWSnYwbDZWMGkwRzZtNVJlQlJiV2k5RnJGWjBSNy1XWWtwQXRBLTFZSVEzZXU5S2haOFdpaGswSkJiMi1xWnRSVjVnd2dwZVNNZ1Z0MUtLY0tfUFRBRkRmMV83V1J4YnhJZGFvYXR3?oc=5",
         "published": "Fri, 25 Dec 2026 09:00:00 GMT",
@@ -103,11 +103,11 @@
           "PA6",
           "PP"
         ],
-        "value": "30%",
+        "value": null,
         "severity": "medium",
-        "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
-        "published": "Thu, 05 Nov 2026 12:25:01 GMT",
+        "headline": "T3ex: Red Sea Crisis Unresolved, Container Freight Rates to Stay Elevated Through at Least September; Air Freight Q3 Even Stronger - finance.biggo.com",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kQjB4ckFaQjdsQnZ2bERRbGZZeFJQTHl4YlpKQVpabWJFSWxVUUlRakVlZGl5QnpJME1yd2lqdEdTaDgtYkRYRzFXSGZIU0g3UENwS1RTbmtZNm41TEtsNldiSWdRbzJFT1JlSzctWjF3Sks5aFE?oc=5",
+        "published": "Mon, 28 Dec 2026 21:52:36 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -117,11 +117,11 @@
           "PA6",
           "PP"
         ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Global Container Freight Rates Rise for Fourth Consecutive Week - \uc870\uc120\uc77c\ubcf4",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVgyME9YY005UUVvMTNmVm0ybnJ3TXVoMGRnZFJnMExfaUVjWS1NZTBFYW5VRjh1MEdMR3JmYXZnM1A0VGt3TFZaeHppcW5UbFB4Y2l0dzllWnJrV3RHaUtkOWswMmRxUWZSYjVsRDFaZlBpU2xzMjNkY2NJVGZHWjZKU0VKRjJa?oc=5",
-        "published": "Thu, 24 Dec 2026 06:24:47 GMT",
+        "value": "30%",
+        "severity": "low",
+        "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
+        "published": "Thu, 05 Nov 2026 12:25:01 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       },
@@ -145,26 +145,25 @@
           "PA6",
           "PP"
         ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Global Container Freight Rates Rise for Fourth Consecutive Week - \uc870\uc120\uc77c\ubcf4",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVgyME9YY005UUVvMTNmVm0ybnJ3TXVoMGRnZFJnMExfaUVjWS1NZTBFYW5VRjh1MEdMR3JmYXZnM1A0VGt3TFZaeHppcW5UbFB4Y2l0dzllWnJrV3RHaUtkOWswMmRxUWZSYjVsRDFaZlBpU2xzMjNkY2NJVGZHWjZKU0VKRjJa?oc=5",
+        "published": "Thu, 24 Dec 2026 06:24:47 GMT",
+        "matched_on": null,
+        "method": "deepseek-v4-flash"
+      },
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
         "value": "50%",
         "severity": "medium",
         "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnJaNHhNS29TelgtYy1fSWF6cVY2cUpnakJTTnIyTjNRaEFCQjNPa1JVSUdtODB5ejF1UnZWWVRHZkd1cGdZOVVOcHJFd0JITkhNb1lJTzBzVEJFYnM3RmxRUmhGNHRCZUxVN3FDd3UzQ0FtQW1acjhQN1BqNU95cUpPcmkxMHRVUWFNLV9xNGJWdGt2Y3hGaWZNdHRQRUs3RE9icw?oc=5",
         "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "matched_on": null,
-        "method": "deepseek-v4-flash"
-      },
-      {
-        "risk_factor": "Turkey minimum wage increase",
-        "materials": [
-          "PP",
-          "PA6",
-          "Steel"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation | Daily Sabah - Daily Sabah",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F0gG0AUFVX3lxTE5vYmx6NjY3ZG1ER25kYVZDT0JoeDk3NzdpQ3VTMlRvNjdhWXAxLWRLZTBaY1JuQmlWTHA5QnpzMkxZcFN6SnFwMklRSDlxWXVueEUtRF8wdHg2clRnY2ZZVGpfZlNLdElPS0JzXzhhUkoxaDROWUNENFhTN015eERjTHdqYXR1a2IxQVNRcTl6T0VXaFhWcVF0VXIyVnlLbHhLUC1DWFJ1N3JrT2tGT3V1NXNYcg?oc=5",
-        "published": "Wed, 09 Dec 2026 08:00:00 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       }
@@ -184,10 +183,10 @@
       "driver_value": "+15%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Red Sea shipping disruption",
+        "risk_factor": "Geopolitical supply disruption",
         "value": null,
-        "severity": "medium",
-        "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
+        "severity": "high",
+        "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -231,7 +230,7 @@
         "monthly_volatility_pct": 1.44,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The macro risk is the 15 percent minimum wage increase in Turkey, which raises local conversion costs and means current PP price levels will not hold, with the price already up last month and averaging +1.18 percent per month over the last three months. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000. The buyer should therefore secure the 600 tons per year at the current EUR 1.17 per kg now, before the wage-driven conversion cost increase is passed through.",
+      "negotiation_argument": "The macro risk is the 15 percent minimum wage increase in Turkey, which raises local conversion costs and means current PP price levels will not hold, with the price trend of +1.18 percent average monthly change over the last three months pointing the same way. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000. The buyer should therefore buy now and secure the current price of EUR 1.17 per kg for the 600 tons per year.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -247,10 +246,10 @@
       "driver_value": "Freight costs +20%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Red Sea shipping disruption",
+        "risk_factor": "Geopolitical supply disruption",
         "value": null,
-        "severity": "medium",
-        "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
+        "severity": "high",
+        "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -294,7 +293,7 @@
         "monthly_volatility_pct": 0.77,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The Red Sea shipping disruption is pushing freight costs up by 20 percent, and that increase will feed into local PA6 list prices with a delay, so the recent downward trend of -0.86 percent per month should not be read as a reason to wait. Although delaying the decision by six months would save about EUR 178,061 on the annual volume, that saving rests on today's falling prices and would be eroded once higher freight is reflected in supplier quotes. The buyer should therefore secure the 1,300 tons of annual PA6 volume now, before the freight-driven increase reaches local list prices.",
+      "negotiation_argument": "The Red Sea shipping disruption is pushing freight costs up by 20 percent, and that increase will feed into local PA6 list prices with a delay, so the recent downward trend of -0.86 percent per month should not be read as a reason to wait. Delaying the decision by six months would save about EUR 178,061 on the annual volume, but that saving rests on the current falling trend holding while freight surcharges are already building into the cost base. The buyer should therefore secure the 1,300 tons of annual PA6 volume now, before the freight increase is reflected in local prices.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -310,10 +309,10 @@
       "driver_value": "High severity",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Turkey minimum wage increase",
+        "risk_factor": "Geopolitical supply disruption",
         "value": null,
-        "severity": "medium",
-        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation | Daily Sabah - Daily Sabah",
+        "severity": "high",
+        "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
         "method": "deepseek-v4-flash"
       },
       "signal": "Delay",
@@ -357,7 +356,7 @@
         "monthly_volatility_pct": 0.79,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten steel availability and push cost higher, and while the rising trend of +1.05 percent average monthly change over the last three months argues for acting now, market volatility is extreme and committing at EUR 785.0 per ton risks buying at a peak. The buyer should therefore delay the commitment and hold the current position in the supplier conversation, accepting that a six-month delay would cost about EUR 246,230 extra on the annual volume as the price of avoiding a peak purchase.",
+      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten steel availability and push cost sharply higher, and although the price trend is up at an average monthly change of +1.05 percent over the last three months, market volatility is extreme and committing now risks buying at a peak. The buyer should therefore delay the decision, accepting that waiting six months would cost about EUR 246,230 extra on the annual volume of EUR 3,925,000, and should hold this position in the supplier conversation until volatility settles.",
       "argument_source": "deepseek-v4-flash"
     }
   ]
