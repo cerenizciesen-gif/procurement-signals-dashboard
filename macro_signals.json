@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:23:11+00:00",
+  "generated_at": "2027-01-02T11:56:31+00:00",
   "classification_method": "deepseek-v4-flash",
   "sources": {
     "exchange_rate": {
@@ -8,9 +8,9 @@
       "pair": "USD/TRY",
       "rate": 51.6922,
       "rate_date": "2026-12-31",
-      "reference_rate": 50.8592,
-      "reference_date": "2026-12-02",
-      "change_pct": 1.64,
+      "reference_rate": 50.8851,
+      "reference_date": "2026-12-03",
+      "change_pct": 1.59,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -34,7 +34,7 @@
         "PP"
       ],
       "value": null,
-      "severity": "high",
+      "severity": "medium",
       "headline": "T3ex: Red Sea Crisis Unresolved, Container Freight Rates to Stay Elevated Through at Least September; Air Freight Q3 Even Stronger - finance.biggo.com",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kQjB4ckFaQjdsQnZ2bERRbGZZeFJQTHl4YlpKQVpabWJFSWxVUUlRakVlZGl5QnpJME1yd2lqdEdTaDgtYkRYRzFXSGZIU0g3UENwS1RTbmtZNm41TEtsNldiSWdRbzJFT1JlSzctWjF3Sks5aFE?oc=5",
       "published": "Mon, 28 Dec 2026 21:52:36 GMT",
@@ -63,7 +63,7 @@
         "Steel"
       ],
       "value": null,
-      "severity": "medium",
+      "severity": "low",
       "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc2pycHB6dFpuZnBYQXRhd2FmNmM2T2tlRy1fNjVEM05lemJZZGVmRWkwZXBVdTNKZmhUdkYxNTZlR21mVW1mTmlxdzI4blREeHZNdm5TR3F3ZUoxSHM3eFg4Q3lqYlZ5WjgtZjNpRmltVjFqc3c1R0J3N0tobVNhdHNVVFk1THlpN0QtSVNXOUdYbWRpZHdhbThOcHMtVnlVcV9OSWFXZXdxUl9wMExJcjRtNWlxMkJiZjNwU09ralfSAcYBQVVfeXFMT183NGhON2p2Wmd6YVRfTDlfQ3MxOElqUTQ2YlpRd2E3Si1ZbUV2MG4wX3pyT0VkZDRxQVpUdlBGSEFJN3VKeTNGcy1NYWtPR2NHeG9FRmJDbHlyU05Sam1DZm9ZVW0xZzcwRlFiSFpicHpaTDlBcXlZWWRXZ21lck80Uzd3Mld5OFpsT1pJQzRyOWpYS0FpWG9DaXZzTmxYR1RFZ2w2dDZXM2QzdWNZWTNlNG5xNnRVeHdPUkN5QVZwZXI4LXJn?oc=5",
       "published": "Wed, 23 Dec 2026 14:11:54 GMT",
@@ -107,11 +107,11 @@
         "PA6",
         "Steel"
       ],
-      "value": null,
-      "severity": "medium",
-      "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
-      "published": "Thu, 24 Dec 2026 05:07:45 GMT",
+      "value": "TL 46,000",
+      "severity": "low",
+      "headline": "T\u00fcrkiye's 6.9 Million Minimum Wage Earners Await 2027 Raise as T\u00fcrk-\u0130\u015f Demands TL 46,000 (About $900) - Metaintro",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkJseEJnc3Y4bEpzMHFzSGdjNDRQanNZZEd2Zl9aQkN3cnBrbUpLaDM2TlhJZXVNYWpfa2NPU0JaMG1ydGZpV2dQd1RQSnJLaDg4NG5laHJVQ1JUcDgtOFVHN1pXQi1QVWxIa1dabi13SWJsTU9kekNEanhva0MxUjNoVU1rMTJackpHWWR6V3U?oc=5",
+      "published": "Thu, 10 Dec 2026 09:14:15 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -122,11 +122,11 @@
         "PA6",
         "Steel"
       ],
-      "value": "TL 46,000 (About $900)",
-      "severity": "medium",
-      "headline": "T\u00fcrkiye's 6.9 Million Minimum Wage Earners Await 2027 Raise as T\u00fcrk-\u0130\u015f Demands TL 46,000 (About $900) - Metaintro",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkJseEJnc3Y4bEpzMHFzSGdjNDRQanNZZEd2Zl9aQkN3cnBrbUpLaDM2TlhJZXVNYWpfa2NPU0JaMG1ydGZpV2dQd1RQSnJLaDg4NG5laHJVQ1JUcDgtOFVHN1pXQi1QVWxIa1dabi13SWJsTU9kekNEanhva0MxUjNoVU1rMTJackpHWWR6V3U?oc=5",
-      "published": "Thu, 10 Dec 2026 09:14:15 GMT",
+      "value": null,
+      "severity": "low",
+      "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
+      "published": "Thu, 24 Dec 2026 08:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
     },
@@ -154,8 +154,8 @@
       ],
       "value": null,
       "severity": "high",
-      "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGY4QmpNU3c3T1NRb2k2LVo1LWZqOXhObklSMEs5SEJGRHFWSlk5NFVnTFpQSElPcXBYUTc4YTYxbnpXSW1zWERac2JleUYzV244WWZJMEdIYnptSGlyenU4U1h3QUhZVi1zRG1DWVp2dDRUb1NxX3FsZ2N2ZnhpZUdvblpVWnJMYkpXODhBZXpxOFVLcUlLZk9LTmJ4R0M3TXM3TGl0Y2o4WklLNTd0eEJ3MFZ3R1RjRkE?oc=5",
+      "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXVIcS02R0lVNkJzM2NVLUdtdVhPb1lpVURjYWZZaTVFRnVsWUUxWElMZHRsQ3M0bU9RdHdfekhVUWYyQThLVEd2bEJ1cTd4V1drak9ZVmN3NzVqaVY4QUJQY2tqLWdaWEhURThyQTJ4TEFMS1BicHY4aEhUOV9Hd2ZxekhQa1BkUDk2NE9wNUkwcUE?oc=5",
       "published": "Tue, 21 Apr 2026 07:00:00 GMT",
       "matched_on": null,
       "method": "deepseek-v4-flash"
@@ -193,24 +193,24 @@
   ],
   "by_material": {
     "PP": {
-      "risk_factor": "Red Sea shipping disruption",
+      "risk_factor": "Geopolitical supply disruption",
       "value": null,
       "severity": "high",
-      "headline": "T3ex: Red Sea Crisis Unresolved, Container Freight Rates to Stay Elevated Through at Least September; Air Freight Q3 Even Stronger - finance.biggo.com",
+      "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
       "method": "deepseek-v4-flash"
     },
     "PA6": {
-      "risk_factor": "Red Sea shipping disruption",
+      "risk_factor": "Geopolitical supply disruption",
       "value": null,
       "severity": "high",
-      "headline": "T3ex: Red Sea Crisis Unresolved, Container Freight Rates to Stay Elevated Through at Least September; Air Freight Q3 Even Stronger - finance.biggo.com",
+      "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
       "method": "deepseek-v4-flash"
     },
     "Steel": {
       "risk_factor": "Geopolitical supply disruption",
       "value": null,
       "severity": "high",
-      "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
+      "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
       "method": "deepseek-v4-flash"
     }
   }

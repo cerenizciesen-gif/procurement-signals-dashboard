@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:23:14+00:00",
+  "generated_at": "2027-01-02T11:56:37+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,7 +67,7 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2027-01-01T13:23:11+00:00",
+    "generated_at": "2027-01-02T11:56:31+00:00",
     "classification_method": "deepseek-v4-flash",
     "exchange_rate": {
       "available": true,
@@ -75,9 +75,9 @@
       "pair": "USD/TRY",
       "rate": 51.6922,
       "rate_date": "2026-12-31",
-      "reference_rate": 50.8592,
-      "reference_date": "2026-12-02",
-      "change_pct": 1.64,
+      "reference_rate": 50.8851,
+      "reference_date": "2026-12-03",
+      "change_pct": 1.59,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -90,7 +90,7 @@
           "PP"
         ],
         "value": null,
-        "severity": "high",
+        "severity": "medium",
         "headline": "T3ex: Red Sea Crisis Unresolved, Container Freight Rates to Stay Elevated Through at Least September; Air Freight Q3 Even Stronger - finance.biggo.com",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kQjB4ckFaQjdsQnZ2bERRbGZZeFJQTHl4YlpKQVpabWJFSWxVUUlRakVlZGl5QnpJME1yd2lqdEdTaDgtYkRYRzFXSGZIU0g3UENwS1RTbmtZNm41TEtsNldiSWdRbzJFT1JlSzctWjF3Sks5aFE?oc=5",
         "published": "Mon, 28 Dec 2026 21:52:36 GMT",
@@ -119,7 +119,7 @@
           "Steel"
         ],
         "value": null,
-        "severity": "medium",
+        "severity": "low",
         "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc2pycHB6dFpuZnBYQXRhd2FmNmM2T2tlRy1fNjVEM05lemJZZGVmRWkwZXBVdTNKZmhUdkYxNTZlR21mVW1mTmlxdzI4blREeHZNdm5TR3F3ZUoxSHM3eFg4Q3lqYlZ5WjgtZjNpRmltVjFqc3c1R0J3N0tobVNhdHNVVFk1THlpN0QtSVNXOUdYbWRpZHdhbThOcHMtVnlVcV9OSWFXZXdxUl9wMExJcjRtNWlxMkJiZjNwU09ralfSAcYBQVVfeXFMT183NGhON2p2Wmd6YVRfTDlfQ3MxOElqUTQ2YlpRd2E3Si1ZbUV2MG4wX3pyT0VkZDRxQVpUdlBGSEFJN3VKeTNGcy1NYWtPR2NHeG9FRmJDbHlyU05Sam1DZm9ZVW0xZzcwRlFiSFpicHpaTDlBcXlZWWRXZ21lck80Uzd3Mld5OFpsT1pJQzRyOWpYS0FpWG9DaXZzTmxYR1RFZ2w2dDZXM2QzdWNZWTNlNG5xNnRVeHdPUkN5QVZwZXI4LXJn?oc=5",
         "published": "Wed, 23 Dec 2026 14:11:54 GMT",
@@ -163,11 +163,11 @@
           "PA6",
           "Steel"
         ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCTGVNOFFnSEFtUUQ5cmNqaWdQbXV2YWM4dG5tNzIxNW9yNVN3bTJaQWhJX2dzZldHWDQ5WkxnNmFaOER0Z0d0VmZWWmhuTGJSdnhnRERSenlQdWVPM1RYbmJwMTVLWWRz?oc=5",
-        "published": "Thu, 24 Dec 2026 05:07:45 GMT",
+        "value": "TL 46,000",
+        "severity": "low",
+        "headline": "T\u00fcrkiye's 6.9 Million Minimum Wage Earners Await 2027 Raise as T\u00fcrk-\u0130\u015f Demands TL 46,000 (About $900) - Metaintro",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkJseEJnc3Y4bEpzMHFzSGdjNDRQanNZZEd2Zl9aQkN3cnBrbUpLaDM2TlhJZXVNYWpfa2NPU0JaMG1ydGZpV2dQd1RQSnJLaDg4NG5laHJVQ1JUcDgtOFVHN1pXQi1QVWxIa1dabi13SWJsTU9kekNEanhva0MxUjNoVU1rMTJackpHWWR6V3U?oc=5",
+        "published": "Thu, 10 Dec 2026 09:14:15 GMT",
         "matched_on": null,
         "method": "deepseek-v4-flash"
       }
@@ -187,10 +187,10 @@
       "driver_value": "+15%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Red Sea shipping disruption",
+        "risk_factor": "Geopolitical supply disruption",
         "value": null,
         "severity": "high",
-        "headline": "T3ex: Red Sea Crisis Unresolved, Container Freight Rates to Stay Elevated Through at Least September; Air Freight Q3 Even Stronger - finance.biggo.com",
+        "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -234,7 +234,7 @@
         "monthly_volatility_pct": 1.44,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The macro risk is the 15 percent minimum wage increase in Turkey, which raises local conversion costs and means current PP price levels will not hold, with the price already up last month and averaging +1.18 percent per month over the last three months. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000. The buyer should secure the 600 tons per year at the current EUR 1.17 per kg now, before the wage-driven conversion cost increase is passed through.",
+      "negotiation_argument": "The 15 percent minimum wage increase in Turkey raises local conversion costs, and with PP prices already up an average of 1.18 percent per month over the last three months, the current level of EUR 1.17 per kg will not hold. Delaying the decision by six months would cost about EUR 49,600 extra on the annual volume of EUR 702,000, so the buyer should secure the 600 tons per year at today's price and conclude the purchase now.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -250,10 +250,10 @@
       "driver_value": "Freight costs +20%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Red Sea shipping disruption",
+        "risk_factor": "Geopolitical supply disruption",
         "value": null,
         "severity": "high",
-        "headline": "T3ex: Red Sea Crisis Unresolved, Container Freight Rates to Stay Elevated Through at Least September; Air Freight Q3 Even Stronger - finance.biggo.com",
+        "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
         "method": "deepseek-v4-flash"
       },
       "signal": "Buy now",
@@ -297,7 +297,7 @@
         "monthly_volatility_pct": 0.77,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "The falling price trend of -0.86 percent per month argues for waiting, but Red Sea shipping disruption has pushed freight costs up 20 percent and this will feed into local list prices with a delay, so the current EUR 2.64 per kg will not hold. Although delaying six months would save about EUR 178,061 on the annual volume, that saving depends on prices continuing to fall and does not account for the freight-driven increase already in the pipeline. The buyer should therefore secure the 1,300 tons of PA6 now, before the freight cost increase is reflected in local list prices.",
+      "negotiation_argument": "The Red Sea shipping disruption is pushing freight costs up by 20 percent, and that increase will feed into local PA6 list prices with a delay, so the recent downward trend of -0.86 percent per month should not be read as a reason to wait. Although delaying the decision by six months would save about EUR 178,061 on the annual volume, that saving rests on the current falling trend holding, which the freight-driven cost pressure makes unlikely. The buyer should therefore secure the 1,300 tons of annual PA6 volume now, before the freight increase is reflected in local prices.",
       "argument_source": "deepseek-v4-flash"
     },
     {
@@ -316,7 +316,7 @@
         "risk_factor": "Geopolitical supply disruption",
         "value": null,
         "severity": "high",
-        "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
+        "headline": "Iran war leads to unprecedented polymer price hikes in April - Plastics News",
         "method": "deepseek-v4-flash"
       },
       "signal": "Delay",
@@ -360,7 +360,7 @@
         "monthly_volatility_pct": 0.79,
         "method": "three-month trend extrapolation, band = historical volatility x sqrt(month)"
       },
-      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten steel availability and push cost higher, and the price trend is already up with an average monthly change of +1.05 percent over the last three months, which argues against waiting. The recommendation is nevertheless to delay, because market volatility is extreme and committing now risks buying at a peak, and delaying the decision by 6 months would cost about EUR 246,230 extra on the annual volume of EUR 3,925,000. The buyer should hold the commitment and communicate the delay to the supplier now, within this month, while keeping the 5,000 tons per year requirement visible.",
+      "negotiation_argument": "Geopolitical supply disruption is a high-severity macro risk that can tighten steel availability and push cost higher, and while the rising trend of +1.05 percent average monthly change over the last three months argues for acting now, market volatility is extreme and committing at EUR 785.0 per ton risks buying at a peak. The buyer should therefore delay the commitment and hold the current position in the supplier conversation, accepting that a six-month delay would cost about EUR 246,230 extra on the annual volume as the price of avoiding a peak purchase.",
       "argument_source": "deepseek-v4-flash"
     }
   ]
